@@ -1,14 +1,16 @@
 ---
-title: "Facebook-to-Facebook: online communication and economic cooperation"
+title: "Factors Affecting Support for Transnational Conservation Targeting Migratory Species"
 authors:
+- Mathias Vogdrup-Schmidt
 - Anna Lou Abatayo
-- John Lynham
-- Katerina Sherstyuk
-date: "2017-09-06T00:00:00Z"
+- Jason Shogren
+- Niels Strange
+- Bo Jellesmark Thorsen
+date: "2019-03-01T00:00:00Z"
 doi: ""
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2017-09-06T00:00:00Z"
+publishDate: "2019-03-01T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -17,10 +19,10 @@ publishDate: "2017-09-06T00:00:00Z"
 publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
-publication: "*Applied Economics Letters,* (25)11: 762-767"
+publication: "*Ecological Economics* (157): 156-164"
 publication_short: ""
 
-abstract: Direct face-to-face communication has traditionally been found to be more effective for fostering economic cooperation than any form of indirect, mediated communication. We inquire whether this is still the case since most young adults routinely use texting and online social media to communicate with each other. We find that young adults in our laboratory public goods experiment are just as adept at finding and sustaining cooperative agreements when communicating within a Facebook group and through online chat as they are in person.
+abstract: To Add
 
 tags:
 - Communication
@@ -31,7 +33,7 @@ featured: false
 # links:
 # - name: ""
 #   url: ""
-url_pdf: https://doi.org/10.1080/13504851.2017.1363857
+url_pdf: https://doi.org/10.1016/j.ecolecon.2018.11.011
 url_code: ''
 url_dataset: ''
 url_poster: ''
@@ -61,5 +63,3 @@ url_video: ''
 #   Otherwise, set `slides: ""`.
 # slides: example
 ---
-
-Supplementary materials can be found [here](https://www.tandfonline.com/doi/suppl/10.1080/13504851.2017.1363857/suppl_file/rael_a_1363857_sm4848.pdf).
