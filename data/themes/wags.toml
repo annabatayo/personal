@@ -5,7 +5,7 @@ name = "wags"
 light = true
 
 # Primary
-primary = "#4caf50"
+primary = "#167c00"
 
 # Menu
 menu_primary = "#0c4f70"
