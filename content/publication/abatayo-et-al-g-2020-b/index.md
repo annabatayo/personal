@@ -1,14 +1,14 @@
 ---
-title: "Facebook-to-Facebook: online communication and economic cooperation"
+title: "Communication, expectations, and trust: An experiment with three media"
 authors:
 - Anna Lou Abatayo
 - John Lynham
 - Katerina Sherstyuk
-date: "2017-09-06T00:00:00Z"
-doi: ""
+date: "2020-10-28 T00:00:00Z"
+doi: "https://doi.org/10.3390/g11040048"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2017-09-06T00:00:00Z"
+publishDate: "2020-10-28 T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -17,21 +17,21 @@ publishDate: "2017-09-06T00:00:00Z"
 publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
-publication: "*Applied Economics Letters,* (25)11: 762-767"
+publication: "*Games,* (11)4: 48"
 publication_short: ""
 
-abstract: Direct face-to-face communication has traditionally been found to be more effective for fostering economic cooperation than any form of indirect, mediated communication. We inquire whether this is still the case since most young adults routinely use texting and online social media to communicate with each other. We find that young adults in our laboratory public goods experiment are just as adept at finding and sustaining cooperative agreements when communicating within a Facebook group and through online chat as they are in person.
+abstract: We studied how communication media affect trust game play. Three popular media were considered: traditional face-to-face, Facebook groups, and anonymous online chat. We considered post-communication changes in players' expectations and preferences, and further analyzed the contents of group communications to understand the channels though which communication appears to improve trust and trustworthiness. For senders, the social, emotional, and game-relevant contents of communication all matter, significantly influencing both their expectations of fair return and preferences towards receivers. Receivers increased trustworthiness is mostly explained by their adherence to the norm of sending back a fair share of the amount received. These results do not qualitatively differ among the three communication media; while face-to-face had the largest volume of messages, all three media proved equally effective in enhancing trust and trustworthiness.
 
 tags:
 - Communication
-- Cooperation
-- Public Goods
+- Trust
+- Trustworthiness
 featured: false
 
 # links:
 # - name: ""
 #   url: ""
-url_pdf: https://doi.org/10.1080/13504851.2017.1363857
+url_pdf: https://www.mdpi.com/2073-4336/11/4/48
 url_code: ''
 url_dataset: ''
 url_poster: ''
@@ -62,4 +62,4 @@ url_video: ''
 # slides: example
 ---
 
-Supplementary materials can be found [here](https://www.tandfonline.com/doi/suppl/10.1080/13504851.2017.1363857/suppl_file/rael_a_1363857_sm4848.pdf).
+Supplementary materials can be found [here](https://www.mdpi.com/2073-4336/11/4/48/s1).

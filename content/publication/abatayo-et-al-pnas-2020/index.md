@@ -1,14 +1,16 @@
 ---
-title: "Facebook-to-Facebook: online communication and economic cooperation"
+title: "Solar geoengineering may lead to excessive cooling and high strategic uncertainty"
 authors:
 - Anna Lou Abatayo
-- John Lynham
-- Katerina Sherstyuk
-date: "2017-09-06T00:00:00Z"
-doi: ""
+- Valentina Bosetti
+- Marco Casari
+- Riccardo Ghidoni
+- Massimo Tavoni
+date: "2020-06-01 T00:00:00Z"
+doi: "https://doi.org/10.1073/pnas.1916637117"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2017-09-06T00:00:00Z"
+publishDate: "2020-06-01 T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -17,21 +19,21 @@ publishDate: "2017-09-06T00:00:00Z"
 publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
-publication: "*Applied Economics Letters,* (25)11: 762-767"
+publication: "*Proceedings of the National Academy of Sciences,* 117(24): 13393-13398"
 publication_short: ""
 
-abstract: Direct face-to-face communication has traditionally been found to be more effective for fostering economic cooperation than any form of indirect, mediated communication. We inquire whether this is still the case since most young adults routinely use texting and online social media to communicate with each other. We find that young adults in our laboratory public goods experiment are just as adept at finding and sustaining cooperative agreements when communicating within a Facebook group and through online chat as they are in person.
+abstract: Climate engineering—the deliberate large-scale manipulation of the Earth’s climate system—is a set of technologies for reducing climate-change impacts and risks. It is controversial and raises novel governance challenges [T. C. Schelling, Climatic Change, 33, 303–307 (1996); J. Virgoe, Climatic Change, 95, 103–119 (2008)]. We focus on the strategic implications of solar geoengineering. When countries engineer the climate, conflict can arise because different countries might prefer different temperatures. This would result in too much geoengineering: the country with the highest preference for geoengineering cools the planet beyond what is socially optimal at the expense of the others—a theoretical possibility termed “free-driving” [M. L. Weitzman, Scand. J. Econ., 117, 1049–1068 (2015)]. This study is an empirical test of this hypothesis. We carry out an economic laboratory experiment based on a public “good or bad” game. We find compelling evidence of free-driving: global geoengineering exceeds the socially efficient level and leads to welfare losses. We also evaluate the possibility of counteracting the geoengineering efforts of others. Results show that countergeoengineering generates high payoff inequality as well as heavy welfare losses, resulting from both strategic and behavioral factors. Finally, we compare strategic behavior in bilateral and multilateral settings. We find that welfare deteriorates even more under multilateralism when countergeoengineering is a possibility. These results have general implications for governing global good or bad commons.
 
 tags:
-- Communication
-- Cooperation
-- Public Goods
+- Geoengineering
+- Climate Engineering
+- Public Goods or Bads
 featured: false
 
 # links:
 # - name: ""
 #   url: ""
-url_pdf: https://doi.org/10.1080/13504851.2017.1363857
+url_pdf: https://www.pnas.org/content/117/24/13393
 url_code: ''
 url_dataset: ''
 url_poster: ''
@@ -62,4 +64,4 @@ url_video: ''
 # slides: example
 ---
 
-Supplementary materials can be found [here](https://www.tandfonline.com/doi/suppl/10.1080/13504851.2017.1363857/suppl_file/rael_a_1363857_sm4848.pdf).
+Supplementary materials can be found [here](https://www.pnas.org/content/117/24/13393/tab-figures-data).

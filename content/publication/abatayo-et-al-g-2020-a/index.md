@@ -4,11 +4,11 @@ authors:
 - Anna Lou Abatayo
 - Lea Skræp Svenningsen
 - Bo Jellesmark Thorsen
-date: "2020-01-21T00:00:00Z"
-doi: ""
+date: "2020-01-21 T00:00:00Z"
+doi: "https://doi.org/10.3390/g11010006"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2020-01-21T00:00:00Z"
+publishDate: "2020-01-21 T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -17,7 +17,7 @@ publishDate: "2020-01-21T00:00:00Z"
 publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
-publication: "*Games,* (11)6: 1-29"
+publication: "*Games,* (11)1: 6"
 publication_short: ""
 
 abstract: Two important aspects of global environmental problems are that (1) the actions of past generations affect the opportunities of the present, and (2) both in the past and the present generations, collaboration across different countries is needed to provide global public goods. In this paper, we study how these two aspects influence public good provisions by running simultaneous intercountry laboratory experiments using a modified public goods game in Denmark, Spain and Ghana. While the theoretical predictions of the modified public goods game do not differ from that of the standard public goods game, our experimental results show otherwise. Pooling across results from our Danish, Spanish and Ghanaian participants, we find that present-generation individuals contribute a higher percentage of their endowments when they have better institutions and a lower percentage of their endowments when they have higher endowments. We also find that present-generation individuals contribute less to transnational public goods only when their initial conditions have not been affected by past-generation contributions.
