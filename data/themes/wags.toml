@@ -1,16 +1,16 @@
 # Theme metadata
-name = "Wags"
+name = "wags"
 
 # Is theme light or dark?
 light = true
 
 # Primary
-primary = "#f5fbf5"
+primary = "#4caf50"
 
 # Menu
-menu_primary = "#084a6d"
+menu_primary = "#0c4f70"
 menu_text = "#fff"
-menu_text_active = "#79a0b2"
+menu_text_active = "#1b5e20"
 menu_title = "#fff"
 
 # Home sections
