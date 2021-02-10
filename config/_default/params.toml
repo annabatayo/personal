@@ -89,7 +89,7 @@ show_related = {book = true, page = false, post = true, project = true, publicat
 
 # Enter contact details (optional). To hide a field, clear it to "".
 email = "anna.abatayo@gmail.com"
-phone = "888 888 88 88"
+phone = "888 888 888"
 
 # Address
 # For country_code, use the 2-letter ISO code (see https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2 )
@@ -248,7 +248,7 @@ plugins_js  = []
 ############################
 ## Maps
 ############################
-[map]
+#[map]
   # To show your address on a map in the Contact widget, enter your latitude and longitude (above)
   # and choose a map provider below.
   #
@@ -263,9 +263,9 @@ plugins_js  = []
   #   "google": Google Maps
   #   "mapnik": OpenStreetMap (Mapnik)
   #   "mapbox": OpenStreetMap (Mapbox)
-  provider = "mapnik"
-  api_key = ""
-  zoom = 15
+#  provider = "mapnik"
+#  api_key = ""
+#  zoom = 15
 
 ############################
 ## Marketing
