@@ -1,5 +1,5 @@
 ---
-title: "Anna Paper"
+title: "An example journal article"
 authors:
 - admin
 - Robert Ford
