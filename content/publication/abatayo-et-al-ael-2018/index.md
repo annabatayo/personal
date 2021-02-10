@@ -3,7 +3,7 @@ title: "Facebook-to-Facebook: online communication and economic cooperation"
 authors:
 - admin
 - John Lynham
-- Katerina Shertyuk
+- Katerina Sherstyuk
 #author_notes:
 #- "Equal contribution"
 #- "Equal contribution"
@@ -11,7 +11,7 @@ date: "2018"
 doi: "10.1080/13504851.2017.1363857"
 
 # Schedule page publish date (NOT publication's date).
-# publishDate: "2018"
+publishDate: "2018"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -31,7 +31,7 @@ featured: false
 
 # links:
 # - name: ""
-# url: 
+#   url: ""
 url_pdf: https://doi.org/10.1080/13504851.2017.1363857
 url_code: ''
 url_dataset: ''
