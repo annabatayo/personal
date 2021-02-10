@@ -74,4 +74,4 @@ highlight_name: false
 I am an applied microeconomist with a keen interest in understanding environmental and natural resource dilemmas, primarily using survey and experimental economic methodologies. 
 
 
-{{< icon name="download" pack="fas" >}} Download my {{< staticref "media/CV_Anna.Abatayo.pdf" "newtab" >}}CV{{< /staticref >}}.
+#{{< icon name="download" pack="fas" >}} Download my {{< staticref #"media/CV_Anna.Abatayo.pdf" "newtab" >}}CV{{< /staticref >}}.
