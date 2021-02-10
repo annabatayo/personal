@@ -34,8 +34,8 @@ featured: false
 
 # links:
 # - name: ""
-#   url: 
-url_pdf: https://doi.org/10.1080/13504851.2017.1363857
+url: https://doi.org/10.1080/13504851.2017.1363857
+# url_pdf: 
 url_code: ''
 url_dataset: ''
 url_poster: ''
