@@ -46,13 +46,13 @@ social:
   link: '/#contact'
 - icon: twitter
   icon_pack: fab
-  link: https://twitter.com/GeorgeCushen
+  link: https://twitter.com/annabatayo
 - icon: graduation-cap  # Alternatively, use `google-scholar` icon from `ai` icon pack
   icon_pack: fas
   link: https://scholar.google.co.uk/citations?user=sIwtMXoAAAAJ
 - icon: github
   icon_pack: fab
-  link: https://github.com/gcushen
+  link: https://github.com/annabatayo
 - icon: linkedin
   icon_pack: fab
   link: https://www.linkedin.com/
@@ -65,7 +65,7 @@ social:
 #   link: media/resume.pdf
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
-email: anna.abatayo@gmail.com
+email: ""
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false
