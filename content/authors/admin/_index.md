@@ -11,7 +11,7 @@ role: Assistant Professor
 # Organizations/Affiliations to show in About widget
 organizations:
 - name: Secret University
-  url: https://www.stanford.edu/
+  url: https://www.wur.nl/en.htm
 
 # Short bio (displayed in user profile at end of posts)
 bio: My research interests include experimental economics, natural resource economics, experimental economics, behavioural economics.
