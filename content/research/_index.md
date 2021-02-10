@@ -1,8 +1,6 @@
 ---
-title: Research
+title: Publications
 cms_exclude: true
-
-testing
 
 # View.
 #   1 = List
