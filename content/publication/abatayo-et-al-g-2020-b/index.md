@@ -20,7 +20,7 @@ publication_types: ["2"]
 publication: "*Games,* (11)4: 48"
 publication_short: ""
 
-abstract: Too add
+abstract: To Add
 
 tags:
 - Communication
