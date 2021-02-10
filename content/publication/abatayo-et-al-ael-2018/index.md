@@ -8,10 +8,10 @@ authors:
 #- "Equal contribution"
 #- "Equal contribution"
 date: "2018"
-doi: ""
+doi: "10.1080/13504851.2017.1363857"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2018"
+# publishDate: "2018"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -24,9 +24,6 @@ publication: "*Applied Economics Letters,* 1-6"
 publication_short: ""
 
 abstract: Direct face-to-face communication has traditionally been found to be more effective for fostering economic cooperation than any form of indirect, mediated communication. We inquire whether this is still the case since most young adults routinely use texting and online social media to communicate with each other. We find that young adults in our laboratory public goods experiment are just as adept at finding and sustaining cooperative agreements when communicating within a Facebook group and through online chat as they are in person.
-
-# Summary. An optional shortened abstract.
-#summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis #placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
 
 tags:
 - Source Themes
@@ -64,6 +61,4 @@ projects: []
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
----
 
-# Supplementary notes can be added here, including [code, math, and images](https://wowchemy.com/docs/writing-markdown-latex/).
