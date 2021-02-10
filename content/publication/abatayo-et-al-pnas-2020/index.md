@@ -7,7 +7,7 @@ authors:
 - Riccardo Ghidoni
 - Massimo Tavoni
 date: "2020-06-01 T00:00:00Z"
-doi: "https://doi.org/10.1073/pnas.1916637117"
+doi: ""
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2020-06-01 T00:00:00Z"

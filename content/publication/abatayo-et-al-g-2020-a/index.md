@@ -5,7 +5,7 @@ authors:
 - Lea Skræp Svenningsen
 - Bo Jellesmark Thorsen
 date: "2020-01-21 T00:00:00Z"
-doi: "https://doi.org/10.3390/g11010006"
+doi: ""
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2020-01-21 T00:00:00Z"
