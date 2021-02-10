@@ -1,14 +1,13 @@
 ---
-title: "Facebook-to-Facebook: online communication and economic cooperation"
+title: "Endogenous vs. exogenous regulations in the commons"
 authors:
 - Anna Lou Abatayo
 - John Lynham
-- Katerina Sherstyuk
-date: "2017-09-06T00:00:00Z"
+date: "2016-03-01T00:00:00Z"
 doi: ""
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2017-09-06T00:00:00Z"
+publishDate: "2016-03-01T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -17,21 +16,23 @@ publishDate: "2017-09-06T00:00:00Z"
 publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
-publication: "*Applied Economics Letters,* (25)11: 762-767"
+publication: "*Journal of Environmental Economics and Management,* (76): 51-66"
 publication_short: ""
 
-abstract: Direct face-to-face communication has traditionally been found to be more effective for fostering economic cooperation than any form of indirect, mediated communication. We inquire whether this is still the case since most young adults routinely use texting and online social media to communicate with each other. We find that young adults in our laboratory public goods experiment are just as adept at finding and sustaining cooperative agreements when communicating within a Facebook group and through online chat as they are in person.
+abstract: It is widely believed that there is strong experimental evidence to support the idea that exogenously imposed regulations crowd out the intrinsic motivations of common pool resource (CPR) users to refrain from over-harvesting. We introduce a novel experimental design that attempts to disentangle potential confounds in previous experiments. A key feature of our experimental design is to have the exact same regulations chosen endogenously as those that are imposed exogenously. When we compare the same regulations chosen endogenously to those externally imposed, we observe no differences in extraction levels among CPR users in a laboratory experiment. We also observe no differences between weak external regulations and no regulations, after controlling for a potential confound. However, when we add communication to our endogenous treatment, we observe significant behavioral differences between endogenous regulations with communication and exogenous regulations without communication. Our results suggest that externally imposed regulations do not crowd out intrinsic motivations in the lab and they confirm that communication facilitates cooperation to reduce extraction.
 
 tags:
 - Communication
-- Cooperation
-- Public Goods
+- Regulations
+- Endogenous Regulations
+- Exogenous Regulations
+- Common Pool Resources
 featured: false
 
 # links:
 # - name: ""
 #   url: ""
-url_pdf: https://doi.org/10.1080/13504851.2017.1363857
+url_pdf: https://www.sciencedirect.com/science/article/abs/pii/S0095069615000923
 url_code: ''
 url_dataset: ''
 url_poster: ''

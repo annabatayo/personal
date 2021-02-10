@@ -22,7 +22,7 @@
     {{ $is_sponsor := site.Params.i_am_a_sponsor | default false }}
     {{ $hide_published_with_footer := site.Params.power_ups.hide_published_with | default true }}
     {{ if not (and $is_sponsor $hide_published_with_footer) }}
-    Publised by <a href="https://annabatayo.com" target="_blank" rel="noopener">Anna Abatayo</a>
+    Published by <a href="https://annabatayo.com" target="_blank" rel="noopener">Anna Abatayo</a>
     using
     <a href="https://wowchemy.com/?utm_campaign=poweredby" target="_blank" rel="noopener">Academia by Hugo</a>.
     {{ end }}

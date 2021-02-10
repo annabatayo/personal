@@ -4,11 +4,11 @@ authors:
 - Anna Lou Abatayo
 - John Lynham
 - Katerina Sherstyuk
-date: "2017-09-06T00:00:00Z"
+date: "2020-08-06T00:00:00Z"
 doi: ""
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2017-09-06T00:00:00Z"
+publishDate: "2020-08-06T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -17,23 +17,24 @@ publishDate: "2017-09-06T00:00:00Z"
 publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
-publication: "*Applied Economics Letters,* (25)11: 762-767"
+publication: "*Journal of Economic Psychology,* (79): 102195"
 publication_short: ""
 
-abstract: Direct face-to-face communication has traditionally been found to be more effective for fostering economic cooperation than any form of indirect, mediated communication. We inquire whether this is still the case since most young adults routinely use texting and online social media to communicate with each other. We find that young adults in our laboratory public goods experiment are just as adept at finding and sustaining cooperative agreements when communicating within a Facebook group and through online chat as they are in person.
+abstract: When are risk preferences stable and when do they change? In general, individual preferences tend to be consistent across time and space but extreme shocks, such as natural disasters, appear to change how people make economic decisions. We conduct an artefactual field experiment with fishers on a remote island in the Philippines and investigate the effect of Typhoon Bopha on risk preferences, along with fairness and time preferences. The typhoon destroyed coral reefs and reduced populations of fish, weakening food security. Comparing individuals from communities that were directly hit by the typhoon with those that were not, we observe evidence that those affected by the typhoon are less risk averse. Stratifying our sample by gender, we observe strong evidence that females affected by the typhoon are more risk-loving than females unaffected by the typhoon. These results are consistent with the hypothesis that extreme negative events cause individuals to be more willing to accept greater risk in return for a larger financial reward.
 
 tags:
-- Communication
-- Cooperation
-- Public Goods
+- Risk
+- Preferences
+- Fishers
+- Natural Disasters
 featured: false
 
 # links:
 # - name: ""
 #   url: ""
-url_pdf: https://doi.org/10.1080/13504851.2017.1363857
+url_pdf: https://doi.org/10.1016/j.joep.2019.102195
 url_code: ''
-url_dataset: ''
+url_dataset: 'https://data.mendeley.com/datasets/cspbknv73x/1
 url_poster: ''
 url_project: ''
 url_slides: ''
@@ -62,4 +63,4 @@ url_video: ''
 # slides: example
 ---
 
-Supplementary materials can be found [here](https://www.tandfonline.com/doi/suppl/10.1080/13504851.2017.1363857/suppl_file/rael_a_1363857_sm4848.pdf).
+Supplementary materials can be found [here](https://ars.els-cdn.com/content/image/1-s2.0-S0167487018307256-mmc2.pdf).
