@@ -1,14 +1,13 @@
 ---
-title: "Facebook-to-Facebook: online communication and economic cooperation"
+title: "Risk preferences after a typhoon: An artefactual field experiment with fishers in the Philippines"
 authors:
 - Anna Lou Abatayo
 - John Lynham
-- Katerina Sherstyuk
-date: "2020-08-06T00:00:00Z"
+date: "2019-08-06T00:00:00Z"
 doi: ""
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2020-08-06T00:00:00Z"
+publishDate: "2019-08-06T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
