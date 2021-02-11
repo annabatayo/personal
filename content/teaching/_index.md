@@ -4,7 +4,7 @@ type: page
 ---
 
 header:
-  caption: "Lecturer"
+  caption: Lecturer
 ---
 
 Lecturer:
@@ -17,8 +17,6 @@ Lecturer:
 - Macroeconomics Refresher Class (Graduate Level), Summer 2009, University of the Philippines, Diliman
 
 ---
-header:
-  caption: "Guest Lecturer"
 ---
 
 Guest Lecturer:
@@ -28,8 +26,6 @@ Honors Seminar I (Undergraduate Level), Fall 2016, American University of Centra
 - Econ 450: Public Economics (Undergraduate Level), Fall 2012, University of Hawai'i at Mānoa
 
 ---
-header:
-  caption: "Teaching Assistant"
 ---
 
 Teaching Assistant:
