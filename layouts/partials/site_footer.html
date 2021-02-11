@@ -22,9 +22,10 @@
     {{ $is_sponsor := site.Params.i_am_a_sponsor | default false }}
     {{ $hide_published_with_footer := site.Params.power_ups.hide_published_with | default true }}
     {{ if not (and $is_sponsor $hide_published_with_footer) }}
-    Published by <a href="https://annabatayo.com" target="_blank" rel="noopener">Anna Abatayo</a>
-    using
-    <a href="https://wowchemy.com/?utm_campaign=poweredby" target="_blank" rel="noopener">Academia by Hugo</a>.
+    <a href="https://annabatayo.com" target="_blank" rel="noopener">Anna Abatayo</a> 2021 &#183;
+    Made using
+    <a href="https://sourcethemes.com/academic/" target="_blank" rel="noopener">Academia</a>.
+    by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a>
     {{ end }}
   </p>
 </footer>
