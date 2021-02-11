@@ -20,7 +20,7 @@ publication_types: ["2"]
 publication: "*Games,* (11)4: 48"
 publication_short: ""
 
-abstract: We studied how communication media affect trust game play. Three popular media were considered: traditional face-to-face, Facebook groups, and anonymous online chat. 
+abstract: We studied how communication media affect trust game play. Three popular media were considered -- traditional face-to-face, Facebook groups, and anonymous online chat. 
 
 tags:
 - Communication
