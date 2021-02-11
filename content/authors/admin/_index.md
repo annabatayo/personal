@@ -11,7 +11,7 @@ role: Assistant Professor
 # Organizations/Affiliations to show in About widget
 organizations:
 - name: Secret University
-  url: https://www.wur.nl/en.htm
+#  url: https://www.wur.nl/en.htm
 
 # Short bio (displayed in user profile at end of posts)
 bio: My research interests include experimental economics, natural resource economics, experimental economics, behavioural economics.
@@ -41,9 +41,9 @@ education:
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "/#contact" for contact widget.
 social:
-- icon: envelope
-  icon_pack: fas
-  link: '/#contact'
+#- icon: envelope
+#  icon_pack: fas
+#  link: '/#contact'
 - icon: orcid
   icon_pack: ai
   link: https://orcid.org/0000-0002-2686-5075
