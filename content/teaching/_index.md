@@ -6,7 +6,6 @@ type: page
 Lecturer
 ---
 
-Lecturer:
 - Facts About the Economy and Reading (FDNECON) (Undergraduate Level), lecturer, Term 1 2020-2021, De La Salle University
 - Environmental Economics and Policy (40348) (Graduate Level), lecturer, Fall 2018, Bocconi University
 - Environmental and Natural Resource Economics (Graduate Level), co-lecturer, Fall 2017, University of Copenhagen
@@ -16,18 +15,20 @@ Lecturer:
 - Macroeconomics Refresher Class (Graduate Level), Summer 2009, University of the Philippines, Diliman
 
 ---
+
+Guest Lecturer
 ---
 
-Guest Lecturer:
 - Experimental Economics (Graduate Level), Fall 2016, University of Copenhagen
 Honors Seminar I (Undergraduate Level), Fall 2016, American University of Central Asia
 - Econ 356: Games and Economic Behavior (Undergraduate Level), Fall 2012, University of Hawai'i at Mānoa
 - Econ 450: Public Economics (Undergraduate Level), Fall 2012, University of Hawai'i at Mānoa
 
 ---
+
+Teaching Assistant
 ---
 
-Teaching Assistant:
 - 30387: Climate Change Economics (Undergraduate Level), Spring 2019, Bocconi University
 - Econ629: Econometrics II (Graduate Level), Fall 2012, University of Hawai'i at Mānoa
 - Econ627: Mathematical Economics (Graduate Level), Fall 2012, University of Hawai'i at Mānoa
