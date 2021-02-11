@@ -23,7 +23,9 @@
     {{ $hide_published_with_footer := site.Params.power_ups.hide_published_with | default true }}
     {{ if not (and $is_sponsor $hide_published_with_footer) }}
     &copy; <a href="https://annabatayo.com" target="_blank" rel="noopener">Anna Abatayo</a> 2021 &#183;
-    Made with &#x2764; and
+    Made with &#x2764;,
+    <a href="https://github.com/" target="_blank" rel="noopener">&#xf09b;</a>,
+     and
     <a href="https://sourcethemes.com/academic/" target="_blank" rel="noopener">Academia</a>
     by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a>.
     {{ end }}
