@@ -3,7 +3,7 @@ title: Teaching
 type: page
 ---
 
-header: Lecturer
+Lecturer
 ---
 
 Lecturer:
