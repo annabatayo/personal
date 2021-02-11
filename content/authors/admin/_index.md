@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Anna Lou Abatayo
+title: Anna Abatayo
 
 # Is this the primary user of the site?
 superuser: true
