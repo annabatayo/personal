@@ -14,7 +14,6 @@ Lecturer
 - Microeconomics Refresher Class (Grad), Summer 2009, University of the Philippines, Diliman
 - Macroeconomics Refresher Class (Grad), Summer 2009, University of the Philippines, Diliman
 
----
 
 Guest Lecturer
 ---
@@ -24,7 +23,6 @@ Guest Lecturer
 - Games and Economic Behavior (UG), Fall 2012, University of Hawai'i at Mānoa
 - Public Economics (UG), Fall 2012, University of Hawai'i at Mānoa
 
----
 
 Teaching Assistant
 ---
