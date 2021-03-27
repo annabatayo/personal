@@ -12,7 +12,7 @@ headless: true
 # Order that this section appears on the page.
 weight: 20
 
-#title: (Under Construction)
+title: (Under Construction)
 #title: Welcome!
 
 # Choose the user profile to display
