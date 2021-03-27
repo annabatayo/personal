@@ -10,7 +10,8 @@ role: Assistant Professor
 
 # Organizations/Affiliations to show in About widget
 organizations:
-- name: Secret University
+- name: Secret for Now
+#  Wageningen University and Research
 #  url: https://www.wur.nl/en.htm
 
 # Short bio (displayed in user profile at end of posts)

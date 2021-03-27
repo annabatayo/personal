@@ -18,6 +18,7 @@ Lecturer
 Guest Lecturer
 ---
 
+- Experimental Economics (Grad), Spring 2021, University of Hawai'i at Mānoa
 - Experimental Economics (Grad), Fall 2016, University of Copenhagen
 - Honors Seminar I (UG), Fall 2016, American University of Central Asia
 - Games and Economic Behavior (UG), Fall 2012, University of Hawai'i at Mānoa
