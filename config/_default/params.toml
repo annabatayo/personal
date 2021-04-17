@@ -95,8 +95,8 @@ email = "anna.abatayo@gmail.com"
 
 # Address
 # For country_code, use the 2-letter ISO code (see https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2 )
-#address = {street = "Hollandseweg 1", city = "Wageningen", postcode = "6706 KN", country = "Netherlands", country_code = "NL"}
-address = {street = "Street Name", city = "City", region = "CA", postcode = "6706 KN", country = "Country", country_code = "US"}
+address = {street = "Hollandseweg 1", city = "Wageningen", postcode = "6706 KN", country = "Netherlands", country_code = "NL"}
+#address = {street = "Street Name", city = "City", region = "CA", postcode = "6706 KN", country = "Country", country_code = "US"}
 
 # Geographic coordinates
 # To get your coordinates, right-click on Google Maps and choose "What's here?". The coords will show up at the bottom.
