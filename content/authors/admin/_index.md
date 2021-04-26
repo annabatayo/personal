@@ -11,7 +11,7 @@ role: Assistant Professor
 # Organizations/Affiliations to show in About widget
 organizations:
 - name: Wageningen University and Research
-url: https://www.wur.nl/en.htm
+- url: https://www.wur.nl/en.htm
 
 # Short bio (displayed in user profile at end of posts)
 bio: I am an incoming Assistant Professor at Wageningen University and Research. My research interests include environmental economics, natural resource economics, experimental economics, and behavioural economics.
