@@ -14,7 +14,7 @@ organizations:
 - url: https://www.wur.nl/en.htm
 
 # Short bio (displayed in user profile at end of posts)
-bio: I am an incoming Assistant Professor at Wageningen University and Research. My research interests include environmental economics, natural resource economics, experimental economics, and behavioural economics.
+bio: My research interests include environmental economics, natural resource economics, experimental economics, and behavioural economics.
 
 # Interests to show in About widget
 interests:
@@ -78,6 +78,6 @@ email: ""
 highlight_name: false
 ---
 
-I am an incoming Assistant Professor at Wageningen University and Research. I am an applied microeconomist with a keen interest in understanding environmental and natural resource dilemmas, specifically those related to cooperation. I primarily use experimental economics and survey methodologies. 
+I am an applied microeconomist with a keen interest in understanding environmental and natural resource dilemmas, specifically those related to cooperation. I primarily use experimental economics and survey methodologies. 
 
 {{< icon name="download" pack="fas" >}} Download my {{< staticref "media/CV_Anna.Abatayo.pdf" "newtab" >}}CV{{< /staticref >}}.
