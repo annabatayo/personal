@@ -341,14 +341,14 @@ small,
 #profile .portrait-title h2 {
   font-size: 1.75em;
   font-weight: 300;
-  color: #000000;
+  color: #004a6d;
   margin: 20px 0 10px 0;
 }
 
 #profile .portrait-title h3 {
   font-size: 1rem;
   font-weight: 300;
-  color: rgba(0,0,0, 0.54);
+  color: #004a6d;
   margin: 0px 0 10px 0;
 }
 
