@@ -14,9 +14,9 @@ menu_primary = "#f6f7f2"
 #004a6d - blue
 #menu_primary = "#0c4c74"
 #xxANNA: This is to edit menu bar color
-menu_text = "#fff"
-menu_text_active = "#fff"
-menu_title = "#fff"
+menu_text = "#1a8819"
+menu_text_active = "#1a8819"
+menu_title = "#1a8819"
 
 #Backgrounds
 background = "#e4f4f3"
