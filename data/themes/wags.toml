@@ -6,18 +6,16 @@ light = true
 
 # Primary
 #xxANNA: This is to edit link colors
-primary = "#14845d"
+primary = "#33b233"
+#primary = "#14845d"
 
 # Menu
-menu_primary = "#33b233"
+menu_primary = "#004a6d"
 #menu_primary = "#0c4c74"
 #xxANNA: This is to edit menu bar color
-menu_text = "#004a6d"
-menu_text_active = "#004a6d"
-menu_title = "#004a6d"
-#menu_text = "#fff"
-#menu_text_active = "#fff"
-#menu_title = "#fff"
+menu_text = "#fff"
+menu_text_active = "#fff"
+menu_title = "#fff"
 
 #Backgrounds
 background = "#e4f4f3"
