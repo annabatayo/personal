@@ -9,10 +9,10 @@ light = true
 primary = "#14845d"
 
 # Menu
-menu_primary = "#004a6d""
+menu_primary = "#004a6d"
 #menu_primary = "#0c4c74"
 #xxANNA: This is to edit menu bar color
-menu_text_active = "#33b233"
+menu_text = "#33b233"
 #menu_text = "#fff"
 menu_text_active = "#fff"
 menu_title = "#fff"
