@@ -10,7 +10,8 @@ primary = "#1a8819"
 #primary = "#14845d"
 
 # Menu
-menu_primary = "#004a6d"
+menu_primary = "#f6f7f2"
+#004a6d - blue
 #menu_primary = "#0c4c74"
 #xxANNA: This is to edit menu bar color
 menu_text = "#fff"
@@ -20,6 +21,6 @@ menu_title = "#fff"
 #Backgrounds
 background = "#e4f4f3"
 home_section_odd = "#ffffff"
-home_section_even = "#f6f7f2"
+#home_section_even = "#f6f7f2"
 #home_section_odd = "#e4f4f3"
-#home_section_even = "#c1dfdb"
+home_section_even = "#c1dfdb"

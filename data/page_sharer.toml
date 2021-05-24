@@ -19,7 +19,7 @@
 
 [[buttons]]
   id = "email"
-  url = "mailto:anna.abatayo@gmail.com"
+  url = "mailto:anna.abatayo@wur.nl"
   title = "Email"
   icon_pack = "fas"
   icon = "envelope"
