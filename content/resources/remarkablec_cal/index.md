@@ -1,9 +1,9 @@
 ---
-title: ReMarkable 2 Interactive Calendar 2021
-subtitle: Download interactive calendar for 2021 here.
+title: ReMarkable Interactive Calendar
+subtitle: An interactive calendar for ReMarkable and ReMarkable2 e-ink tablets. 
 
 # Summary for listings and search engines
-summary: Download from this website an interactive calendar for Remarkable2.
+summary: test
 
 # Link this post with a project
 projects: []
@@ -37,9 +37,13 @@ tags:
 - 2021
 
 categories:
-- Organization
+- Storage and Organization
 ---
 
-## Overview
+## Description
+Sharing a minimalist weekly and monthly interactive planner that I created specifically for the ReMarkable and ReMarkable2 e-ink tables but can be used for other tablets as well. Free to download and use. Comments and suggestions for improvement are most welcome. 
 
-Download from here.
+Please refer interested individuals to this website instead of sharing the file directly to them. Thank you. 
+
+{{< icon name="download" pack="fas" >}} Download the interactive calendar for ReMarkable and ReMarkable2 {{< staticref "media/Year 2021.pdf" "newtab" >}}here{{< /staticref >}}.
+
