@@ -3,7 +3,7 @@ title: ReMarkable Interactive Calendar
 subtitle: An interactive calendar for ReMarkable and ReMarkable2 e-ink tablets. 
 
 # Summary for listings and search engines
-summary: test
+summary: An interactive calendar for ReMarkable and ReMarkable2 e-ink tablets.
 
 # Link this post with a project
 projects: []

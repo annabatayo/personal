@@ -1,5 +1,5 @@
 ---
-title: Posts
+title: Resources
 cms_exclude: true
 
 # View.
