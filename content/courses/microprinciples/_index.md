@@ -31,10 +31,11 @@ This is an introductory economics course that examines how scarce resources are 
 There are no prerequisites for this course.
 {{< /spoiler >}}
 
-{{< spoiler text="How often do the courses run?" >}}
-Monday to Friday, 08 Jul - 15 Aug 2013
+{{< spoiler text="Where was this class taught" >}}
+University of Hawai'i at Manoa (Honolulu HI, USA).
 {{< /spoiler >}}
 
-{{< spoiler text="When are the office hours?" >}}
-Tuesdays and Thursdays, 13:00 - 14:00 @ Saunders 525
+{{< spoiler text="When was this class taught" >}}
+This class was taught in Summer 2013, Session II.
 {{< /spoiler >}}
+
