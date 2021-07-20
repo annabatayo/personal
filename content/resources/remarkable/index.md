@@ -23,7 +23,7 @@ featured: false
 # Featured image
 # Place an image named `featured.jpg/png` in this page's folder and customize its options here.
 image:
-  caption: 'Image credit: [**Unsplash**](https://unsplash.com/photos/CpkOjOcXdUY)'
+  caption: 'Image credit: [**Anna Lou Abatayo**]'
   focal_point: ""
   placement: 2
   preview_only: false
@@ -41,7 +41,7 @@ categories:
 ---
 
 ## Description
-Sharing a minimalist weekly and monthly interactive planner that I created specifically for the ReMarkable and ReMarkable2 e-ink tables but can be used for other tablets as well. Free to download and use. Comments and suggestions for improvement are most welcome. 
+Sharing a minimalist weekly and monthly interactive planner that I created specifically for the ReMarkable and ReMarkable2 e-ink tablets but can be used for other tablets as well. Free to download and use. Comments and suggestions for improvement are most welcome. 
 
 Please refer interested individuals to this website instead of sharing the file directly to them. Thank you. 
 
