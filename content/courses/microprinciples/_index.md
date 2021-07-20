@@ -6,10 +6,6 @@ date: '2013-07-08'
 type: book
 ---
 
-{{< figure src="featured.jpg" >}}
-
-{{< toc hide_on="xl" >}}
-
 ## What you will learn
 
 - General economics and microeconomics terminology, concepts, and theories

@@ -6,10 +6,6 @@ date: '2016-10-17'
 type: book
 ---
 
-{{< figure src="featured.jpg" >}}
-
-{{< toc hide_on="xl" >}}
-
 ## What you will learn
 
 At the end of this course, students should become familiar with the most important contributions to experimental and behavioral economics, to critically assess the importance of these findings for the understanding of economic behavior and evaluate the strengths and weaknesses of applying experimental and behavioral methods in research, and demonstrate understanding and apply basic principles of experimental design, conduct and analysis.

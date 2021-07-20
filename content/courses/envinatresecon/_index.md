@@ -6,10 +6,6 @@ date: '2017-02-06'
 type: book
 ---
 
-{{< figure src="featured.jpg" >}}
-
-{{< toc hide_on="xl" >}}
-
 ## What you will learn
 
 The course gives a comprehensive introduction to the principles of environmental and natural resource economics. It will provide the participants with the knowledge needed to understand the economic aspects of environmental policy issues and the theoretical basis required to take advanced courses in environmental and natural resource economics at the graduate level.

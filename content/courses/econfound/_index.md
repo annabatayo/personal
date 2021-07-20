@@ -6,10 +6,6 @@ date: '2019-10-20'
 type: book
 ---
 
-{{< figure src="featured.jpg" >}}
-
-{{< toc hide_on="xl" >}}
-
 ## What you will learn
 
 - Describe facts and issues about the Philippine, ASEAN, and world economies. 
