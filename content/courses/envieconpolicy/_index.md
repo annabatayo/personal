@@ -24,10 +24,10 @@ This course will provide the student with the necessary tools to be an avid cons
 There are no prerequisites for this course.
 {{< /spoiler >}}
 
-{{< spoiler text="Where was this class taught" >}}
+{{< spoiler text="Where was this class taught?" >}}
 Bocconi University (Milan, Italy)
 {{< /spoiler >}}
 
-{{< spoiler text="When was this class taught" >}}
+{{< spoiler text="When was this class taught?" >}}
 Fall 2018.
 {{< /spoiler >}}

@@ -31,11 +31,11 @@ This is an introductory economics course that examines how scarce resources are 
 There are no prerequisites for this course.
 {{< /spoiler >}}
 
-{{< spoiler text="Where was this class taught" >}}
+{{< spoiler text="Where was this class taught?" >}}
 University of Hawai'i at Manoa (Honolulu HI, USA).
 {{< /spoiler >}}
 
-{{< spoiler text="When was this class taught" >}}
+{{< spoiler text="When was this class taught?" >}}
 Summer 2013, Session II.
 {{< /spoiler >}}
 

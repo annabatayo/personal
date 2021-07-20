@@ -53,10 +53,10 @@ During the course students will develop a systematic understanding of the econom
 The course is an intermediate level course and it is assumed that students have a good grounding in basic microeconomics. For example LOJB10259 Micro Economics or similar.
 {{< /spoiler >}}
 
-{{< spoiler text="Where was this class taught" >}}
+{{< spoiler text="Where was this class taught?" >}}
 University of Copenhagen (Copenhagen, Denmark).
 {{< /spoiler >}}
 
-{{< spoiler text="When was this class taught" >}}
+{{< spoiler text="When was this class taught?" >}}
 Block 3, AY 2016-2017. 
 {{< /spoiler >}}

@@ -32,10 +32,10 @@ This course introduces students to basic facts about the economy and provides a 
 There are no prerequisites for this course.
 {{< /spoiler >}}
 
-{{< spoiler text="Where was this class taught" >}}
+{{< spoiler text="Where was this class taught?" >}}
 Online via the De La Salle University Canvas (Manila, Philippines).
 {{< /spoiler >}}
 
-{{< spoiler text="When was this class taught" >}}
+{{< spoiler text="When was this class taught?" >}}
 Two classes were taught in Term 1, AY 2019-2020. 
 {{< /spoiler >}}

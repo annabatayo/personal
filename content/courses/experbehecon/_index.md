@@ -29,10 +29,10 @@ This course aims to introduce experimental and behavioral economics and its vari
 - Game Theory
 {{< /spoiler >}}
 
-{{< spoiler text="Where was this class taught" >}}
+{{< spoiler text="Where was this class taught?" >}}
 American University in Central Asia (Bishkek, Kyrgyzstan).
 {{< /spoiler >}}
 
-{{< spoiler text="When was this class taught" >}}
+{{< spoiler text="When was this class taught?" >}}
 Fall 2016.
 {{< /spoiler >}}
