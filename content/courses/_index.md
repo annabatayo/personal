@@ -1,5 +1,5 @@
 ---
-title: Courses
+title: Teaching
 type: page
 
 header:
@@ -7,4 +7,4 @@ header:
   image: ""
 ---
 
-I teach the following courses:
+I have taught the following courses:

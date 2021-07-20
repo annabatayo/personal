@@ -15,7 +15,7 @@
 
 [[main]]
   name = "TEACHING"
-  url = "./teaching/"
+  url = "courses/"
   weight = 30
 
 #[[main]]
