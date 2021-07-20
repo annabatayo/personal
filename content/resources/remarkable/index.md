@@ -1,9 +1,9 @@
 ---
 title: reMarkable Interactive Planner
-subtitle: An interactive planner for ReMarkable and ReMarkable2 e-ink tablets. 
+subtitle: An interactive planner for reMarkable and reMarkable2 e-ink tablets. 
 
 # Summary for listings and search engines
-summary: An interactive planner for ReMarkable and ReMarkable2 e-ink tablets. 
+summary: An interactive planner for reMarkable and reMarkable2 e-ink tablets. 
 
 # Link this post with a project
 projects: []
@@ -42,7 +42,7 @@ categories:
 ---
 
 ## Description
-Sharing a minimalist weekly and monthly interactive planner that I created specifically for the reMarkable and reMarkable2 e-ink tablets, but can be used for other tablets as well. To use, simply drag and drop from your computer to the reMarkable app. The last two pages of the PDF file are extra pages you can duplicate and move. 
+Sharing a minimalist weekly and monthly interactive planner that I created specifically for the reMarkable and reMarkable2 e-ink tablets, but can be used for other tablets as well. To use, simply drag and drop from your computer to the reMarkable app. The last two pages of the PDF file are extra pages that can be duplicated and moved.
 
 Free to download and use. Comments and suggestions for improvement are most welcome. Please refer interested individuals to this website instead of sharing the file directly to them. Thank you. 
 
