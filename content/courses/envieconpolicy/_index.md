@@ -29,5 +29,5 @@ Bocconi University (Milan, Italy)
 {{< /spoiler >}}
 
 {{< spoiler text="When was this class taught" >}}
-This class was taught in Fall 2018. Classes were on Mondays and Thursdays.
+Fall 2018.
 {{< /spoiler >}}

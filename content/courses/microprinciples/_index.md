@@ -36,6 +36,6 @@ University of Hawai'i at Manoa (Honolulu HI, USA).
 {{< /spoiler >}}
 
 {{< spoiler text="When was this class taught" >}}
-This class was taught in Summer 2013, Session II.
+Summer 2013, Session II.
 {{< /spoiler >}}
 

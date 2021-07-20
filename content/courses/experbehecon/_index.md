@@ -34,5 +34,5 @@ American University in Central Asia (Bishkek, Kyrgyzstan).
 {{< /spoiler >}}
 
 {{< spoiler text="When was this class taught" >}}
-Class was taught in Fall 2016.
+Fall 2016.
 {{< /spoiler >}}

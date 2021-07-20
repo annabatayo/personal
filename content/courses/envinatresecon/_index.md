@@ -58,5 +58,5 @@ University of Copenhagen (Copenhagen, Denmark).
 {{< /spoiler >}}
 
 {{< spoiler text="When was this class taught" >}}
-Two classes were taught in Block 3, AY 2016-2017. 
+Block 3, AY 2016-2017. 
 {{< /spoiler >}}
