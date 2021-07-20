@@ -1,5 +1,5 @@
 ---
-title: ReMarkable Interactive Planner
+title: reMarkable Interactive Planner
 subtitle: An interactive planner for ReMarkable and ReMarkable2 e-ink tablets. 
 
 # Summary for listings and search engines
