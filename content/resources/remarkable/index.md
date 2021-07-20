@@ -41,9 +41,9 @@ categories:
 ---
 
 ## Description
-Sharing a minimalist weekly and monthly interactive planner that I created specifically for the ReMarkable and ReMarkable2 e-ink tablets but can be used for other tablets as well. Free to download and use. Comments and suggestions for improvement are most welcome. 
+Sharing a minimalist weekly and monthly interactive planner that I created specifically for the reMarkable and reMarkable2 e-ink tablets, but can be used for other tablets as well. To use, simply drag and drop from your computer to the reMarkable app. The last two pages of the PDF files are extra pages you can duplicate and move. 
 
-Please refer interested individuals to this website instead of sharing the file directly to them. Thank you. 
+Free to download and use. Comments and suggestions for improvement are most welcome. Please refer interested individuals to this website instead of sharing the file directly to them. Thank you. 
 
 {{< icon name="download" pack="fas" >}} Download the interactive calendar for ReMarkable and ReMarkable2 {{< staticref "media/Year 2021.pdf" "newtab" >}}here{{< /staticref >}}.
 
