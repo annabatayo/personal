@@ -1,8 +1,8 @@
 ---
-title: 📊 Learn Data Science
-linkTitle: Data Science
-summary: An example of using Wowchemy's Book layout for publishing online courses.
-date: '2021-01-24'
+title: Experimental and Behavioral Economics
+linkTitle: Experimental and Behavioral Economics
+summary: This course aims to introduce experimental and behavioral economics and its various applications in economics, psychology and business.
+date: '2016-10-17'
 type: book
 ---
 
@@ -12,17 +12,11 @@ type: book
 
 ## What you will learn
 
-- Fundamental {{<hl>}}Python programming skills{{</hl>}}
-- {{<hl>}}Statistical concepts{{</hl>}} and how to apply them in practice
-- Gain experience with the {{<hl>}}Scikit{{</hl>}}, including data visualization with {{<hl>}}Plotly{{</hl>}} and data wrangling with {{<hl>}}Pandas{{</hl>}}
+At the end of this course, students should become familiar with the most important contributions to experimental and behavioral economics, to critically assess the importance of these findings for the understanding of economic behavior and evaluate the strengths and weaknesses of applying experimental and behavioral methods in research, and demonstrate understanding and apply basic principles of experimental design, conduct and analysis.
 
 ## Program overview
 
-The demand for skilled data science practitioners is rapidly growing. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi.
-
-## Courses in this program
-
-{{< list_children >}}
+This course aims to introduce experimental and behavioral economics and its various applications in economics, psychology and business. Students are expected to write group research proposals, present these proposals on the last day of class and submit them two weeks after the class has ended. To provide students with first-hand experience on how experiments are conducted, we will be conducting experiments in the classroom. Students are required to have intermediate microeconomics and basic game theory background.
 
 ## Meet your instructor
 
@@ -31,11 +25,14 @@ The demand for skilled data science practitioners is rapidly growing. Lorem ipsu
 ## FAQs
 
 {{< spoiler text="Are there prerequisites?" >}}
-There are no prerequisites for the first course.
+- Intermediate Microeconomics
+- Game Theory
 {{< /spoiler >}}
 
 {{< spoiler text="How often do the courses run?" >}}
-Continuously, at your own pace.
+Monday to Friday, 17-22 Oct 2016
 {{< /spoiler >}}
 
-{{< cta cta_text="Begin the course" cta_link="python" >}}
+{{< spoiler text="When are the office hours?" >}}
+Monday to Friday, 15:00 - 16:00 
+{{< /spoiler >}}

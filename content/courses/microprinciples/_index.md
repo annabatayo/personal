@@ -1,6 +1,6 @@
 ---
 title: Principles of Microeconomics
-linkTitle: Micro Principles
+linkTitle: Principles of Microeconomics
 summary: This is an introductory economics course that examines how scarce resources are allocated through market mechanisms. 
 date: '2013-07-08'
 type: book
@@ -32,9 +32,9 @@ There are no prerequisites for this course.
 {{< /spoiler >}}
 
 {{< spoiler text="How often do the courses run?" >}}
-Daily. 
+Monday to Friday, 08 Jul - 15 Aug 2013
 {{< /spoiler >}}
 
-{{< spoiler text="When and where are the office hours?" >}}
+{{< spoiler text="When are the office hours?" >}}
 Tuesdays and Thursdays, 13:00 - 14:00 @ Saunders 525
 {{< /spoiler >}}

@@ -1,8 +1,8 @@
 ---
-title: 📊 Learn Data Science
-linkTitle: Data Science
-summary: An example of using Wowchemy's Book layout for publishing online courses.
-date: '2021-01-24'
+title: Environmental and Natural Resource Economics
+linkTitle: Environmental and Natural Resource Economics
+summary: This course will provide the student with the necessary tools to be an avid consumer of an area of environmental economics literature and eventually a producer of the literature.
+date: '2017-02-06'
 type: book
 ---
 
@@ -12,17 +12,36 @@ type: book
 
 ## What you will learn
 
-- Fundamental {{<hl>}}Python programming skills{{</hl>}}
-- {{<hl>}}Statistical concepts{{</hl>}} and how to apply them in practice
-- Gain experience with the {{<hl>}}Scikit{{</hl>}}, including data visualization with {{<hl>}}Plotly{{</hl>}} and data wrangling with {{<hl>}}Pandas{{</hl>}}
+The course gives a comprehensive introduction to the principles of environmental and natural resource economics. It will provide the participants with the knowledge needed to understand the economic aspects of environmental policy issues and the theoretical basis required to take advanced courses in environmental and natural resource economics at the graduate level.
+
+Having completed the course it is expected that the student is able to:
+Knowledge:
+- Define externalities.
+- Understand the economic principles behind the design of environmental policy instruments. 
+- Understand the issues associated with regulation of international environmental problems.
+- Understand the welfare economic principles behind social discounting.
+- Understand the principles underlying non-market economic valuation methods and cost-benefit analysis.
+- Understand the principles behind optimal utilization of renewable and non-renewable natural resources.
+- Understand the ethical positions underlying environmental sustainability concepts and discounting.
+
+Skills:
+- Identify relevant policy instruments to internalize different types of externalities.
+- Evaluate the consequences of applying a policy instrument to address an environmental problem.
+- Identify relevant project and policy appraisal methods.
+- Evaluate alternative approaches to renewable and non-renewable natural resource utilization.
 
 ## Program overview
 
-The demand for skilled data science practitioners is rapidly growing. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi.
+This course is an intermediate level course intended to provide students with a comprehensive introduction to environmental and natural resource economics. It is assumed that students have a good grounding in basic microeconomics.
 
-## Courses in this program
+Core components of the course are:
+- Environmental sustainability concepts and ethics.
+- The welfare economic foundation of environmental economics.
+- Externalities and the design of policy instruments to address environmental problems. 
+- The economic concept of value and measurement of environmental benefits using non-market valuation methods.
+- Optimal utilisation of renewable and non-renewable natural resources.
 
-{{< list_children >}}
+During the course students will develop a systematic understanding of the economic rationale behind the use of environmental policy instruments, economic valuation principles, and criteria for optimal use of natural resources.
 
 ## Meet your instructor
 
@@ -31,11 +50,13 @@ The demand for skilled data science practitioners is rapidly growing. Lorem ipsu
 ## FAQs
 
 {{< spoiler text="Are there prerequisites?" >}}
-There are no prerequisites for the first course.
+The course is an intermediate level course and it is assumed that students have a good grounding in basic microeconomics. For example LOJB10259 Micro Economics or similar.
 {{< /spoiler >}}
 
 {{< spoiler text="How often do the courses run?" >}}
-Continuously, at your own pace.
+Mondays and Wednesdays, 06 Feb - 01 Mar 2017
 {{< /spoiler >}}
 
-{{< cta cta_text="Begin the course" cta_link="python" >}}
+{{< spoiler text="When are the office hours?" >}}
+Tuesdays and Thursdays, 13:00 - 14:00
+{{< /spoiler >}}
