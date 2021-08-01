@@ -35,8 +35,7 @@ featured: false
 #   url: ""
 url_pdf: https://www.pnas.org/content/117/24/13393
 url_code: ''
-url_dataset_1: https://www.pnas.org/highwire/filestream/929033/field_highwire_adjunct_files/1/pnas.1916637117.sd01.txt
-url_dataset_2: https://www.pnas.org/highwire/filestream/929033/field_highwire_adjunct_files/1/pnas.1916637117.sd02.txt
+url_dataset: https://www.pnas.org/highwire/filestream/929033/field_highwire_adjunct_files/1/pnas.1916637117.sd01.txt
 url_poster: ''
 url_project: ''
 url_slides: ''
