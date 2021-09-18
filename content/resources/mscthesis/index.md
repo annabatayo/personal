@@ -1,0 +1,49 @@
+---
+title: Thesis Brochure
+subtitle: Potential topics for BSc and MSc students doing their thesis with the Environmental Economics and Natural Resources (ENR) Group.
+
+# Summary for listings and search engines
+summary: Potential topics for BSc and MSc students doing their thesis with the Environmental Economics and Natural Resources (ENR) Group.
+
+# Link this post with a project
+projects: []
+
+# Date published
+date: "2020-09-20T00:00:00Z"
+
+# Date updated
+lastmod: "2020-09-20T00:00:00Z"
+
+# Is this an unpublished draft?
+draft: false
+
+# Show this page in the Featured widget?
+featured: false
+
+# Featured image
+# Place an image named `featured.jpg/png` in this page's folder and customize its options here.
+image:
+  caption: 'Image credit: **ENR Group, WUR**'
+  focal_point: ""
+  placement: 2
+  preview_only: false
+
+authors:
+- admin
+
+tags:
+- Bacherlor's Thesis
+- Master's Thesis
+- Environmental Economics
+- Natural Resource Economics
+
+
+categories:
+- Thesis Topic
+---
+
+## Description
+Feel free to approach me with ideas for you Bacherlor's/Master's thesis. You can also look at potential topics from the ENR Thesis Brochure below.
+
+{{< icon name="download" pack="fas" >}} Download the ENR Thesis Brochure {{< staticref "media/ENR thesis brochure.pdf" "newtab" >}}here{{< /staticref >}}.
+
