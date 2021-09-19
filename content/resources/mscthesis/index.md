@@ -43,7 +43,7 @@ categories:
 ---
 
 ## Description
-Feel free to approach me with ideas for your Bacherlor's/Master's thesis. You can also look at potential topics from the ENR Thesis Brochure below.
+Doing your thesis with the ENR group and thinking about or searching for a thesis topic? Feel free to approach with your thesis ideas and we can unpack them together. You may also get inspiration by looking at potential topics from the ENR Thesis Brochure below. 
 
 {{< icon name="download" pack="fas" >}} Download the ENR Thesis Brochure {{< staticref "media/ENR thesis brochure.pdf" "newtab" >}}here{{< /staticref >}}.
 
