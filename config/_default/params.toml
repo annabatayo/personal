@@ -91,7 +91,7 @@ show_related = {book = true, page = false, post = true, project = true, publicat
 # Enter contact details (optional). To hide a field, clear it to "".
 #email = "anna.abatayo@gmail.com"
 email = "anna.abatayo@wur.nl"
-#phone = "888 888 888"
+phone = "+31317485928"
 
 # Address
 # For country_code, use the 2-letter ISO code (see https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2 )
