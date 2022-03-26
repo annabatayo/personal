@@ -2,8 +2,8 @@
 title: Teaching
 type: page
 
-header: Test
-  caption: ""
+header: 
+  caption: "Test"
   image: ""
 ---
 
