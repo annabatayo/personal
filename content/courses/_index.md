@@ -2,7 +2,7 @@
 title: Teaching
 type: page
 
-header:
+header: Test
   caption: ""
   image: ""
 ---
