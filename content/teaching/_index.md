@@ -5,7 +5,7 @@ type: page
 
 <style>
   .bottom-three {
-     margin-bottom: 3cm;
+     margin-bottom: 1cm;
   }
 </style>
 
@@ -41,6 +41,9 @@ Guest Lecturer
 - Games and Economic Behavior (UG), Fall 2012, University of Hawai'i at Mānoa
 - Public Economics (UG), Fall 2012, University of Hawai'i at Mānoa
 
+
+<p class="bottom-three">
+</p>
 
 Teaching Assistant
 ---
