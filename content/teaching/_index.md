@@ -3,7 +3,13 @@ title: Teaching
 type: page
 ---
 
-<p>
+<style>
+  .bottom-three {
+     margin-bottom: 3cm;
+  }
+</style>
+
+<p class="bottom-three">
 </p>
 
 
@@ -21,7 +27,7 @@ Lecturer
 - Microeconomics Refresher Class (Grad), Summer 2009, University of the Philippines, Diliman
 - Macroeconomics Refresher Class (Grad), Summer 2009, University of the Philippines, Diliman
 
-<p>
+<p class="bottom-three">
 </p>
 
 
