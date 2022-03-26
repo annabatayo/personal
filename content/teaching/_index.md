@@ -3,6 +3,9 @@ title: Teaching
 type: page
 ---
 
+<p>
+</p>
+
 
 Lecturer
 ---
@@ -17,6 +20,9 @@ Lecturer
 - Principles of Microeconomics (UG), Summer 2013, University of Hawai'i at Mānoa
 - Microeconomics Refresher Class (Grad), Summer 2009, University of the Philippines, Diliman
 - Macroeconomics Refresher Class (Grad), Summer 2009, University of the Philippines, Diliman
+
+<p>
+</p>
 
 
 Guest Lecturer
