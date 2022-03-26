@@ -3,9 +3,13 @@ title: Teaching
 type: page
 ---
 
+
 Lecturer
 ---
 
+- Environmental Economics in Practice (UG), Period 6 2022, Wageningen University
+- Climate Governance (Grad), Period 5 2022, Wageningen University
+- Central Themes in Economics of Development (Grad), Period 5 2022, Wageningen University
 - Foundations of Economics (UG), Term 1 2020-2021, De La Salle University
 - Environmental Economics and Policy (Grad), Fall 2018, Bocconi University
 - Environmental and Natural Resource Economics (Grad), Fall 2017, University of Copenhagen
@@ -17,7 +21,8 @@ Lecturer
 
 Guest Lecturer
 ---
-- Climate Governance (Grad), Spring 2021, Wageningen University and Research
+- Economics (UG), Period 2 2022, Wageningen University
+- Climate Governance (Grad), Period 5 2021, Wageningen University
 - Experimental Economics (Grad), Spring 2021, University of Hawai'i at Mānoa
 - Experimental Economics (Grad), Fall 2016, University of Copenhagen
 - Honors Seminar I (UG), Fall 2016, American University of Central Asia
