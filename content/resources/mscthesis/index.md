@@ -12,7 +12,7 @@ projects: []
 date: "2020-09-20T00:00:00Z"
 
 # Date updated
-lastmod: "2020-09-20T00:00:00Z"
+lastmod: "2022-07-10T00:00:00Z"
 
 # Is this an unpublished draft?
 draft: false
