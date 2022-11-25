@@ -19,21 +19,25 @@ publishDate: "2021-02-22T00:00:00Z"
 publication_types: ["3"]
 
 # Publication name and optional abbreviated publication name.
-publication: "*Center for European Studies Paper Series* No 461"
+publication: "*Center for European Studies Paper Series* No. 461"
 publication_short: ""
 
-abstract: Climate geoengineering strategies can help reduce the economic and ecological impacts of global warming. However, governing geoengineering is challenging - since climate preferences vary across countries, excessive deployment relative to the socially optimal level is likely. Through a laboratory experiment on a public good-or-bad game, we study whether side-payments can address this governance problem. While theoretically effective, our experimental results show only a modest impact of side-payments on outcomes, especially in a multilateral setup. Replacing unstructured bilateral exchanges with a treaty framework simplifies the action space and performs moderately better.
+abstract: Climate geoengineering strategies can help reduce the economic and ecological impacts of global warming. However, governing geoengineering is challenging: since climate preferences vary across countries, excessive deployment relative to the socially optimal level is likely. Through a laboratory experiment on a public good-or-bad game, we study whether side-payments can address this governance problem. While theoretically effective, our experimental results show only a modest impact of side-payments on outcomes, especially in a multilateral setup. Replacing unstructured bilateral exchanges with a treaty framework simplifies the action space and performs moderately better.
 
 tags:
-- Geoengineering
-- Climate Engineering
-- Public Goods or Bads
+- Climate Governance
+- Public Good or Bad
+- Free-driving
+- Transfers
+- Promises
+- Experiment
+- Coase Theorem
 featured: false
 
 # links:
 # - name: ""
 #   url: ""
-url_pdf: https://ssrn.com/abstract=3790706
+url_pdf: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3790706
 url_code: ''
 url_dataset: ''
 url_poster: ''
