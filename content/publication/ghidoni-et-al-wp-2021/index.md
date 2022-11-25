@@ -1,9 +1,9 @@
 ---
-title: "Governing climate geoengineering: Side‐payments are not enough"
+title: "Governing Climate Geoengineering: Side-Payments Are Not Enough"
 authors:
 - Riccardo Ghidoni
 - Anna Lou Abatayo
-- Valentina Bossetti
+- Valentina Bosetti
 - Marco Casari
 - Massimo Tavoni
 date: "2021-02-22T00:00:00Z"
@@ -19,7 +19,7 @@ publishDate: "2021-02-22T00:00:00Z"
 publication_types: ["3"]
 
 # Publication name and optional abbreviated publication name.
-publication: "*Center for European Studies Paper Series* No. 461"
+publication: "*University of Milan Bicocca Working Paper* No. 461"
 publication_short: ""
 
 abstract: Climate geoengineering strategies can help reduce the economic and ecological impacts of global warming. However, governing geoengineering is challenging: since climate preferences vary across countries, excessive deployment relative to the socially optimal level is likely. Through a laboratory experiment on a public good-or-bad game, we study whether side-payments can address this governance problem. While theoretically effective, our experimental results show only a modest impact of side-payments on outcomes, especially in a multilateral setup. Replacing unstructured bilateral exchanges with a treaty framework simplifies the action space and performs moderately better.
@@ -27,7 +27,9 @@ abstract: Climate geoengineering strategies can help reduce the economic and eco
 tags:
 - Climate Governance
 - Public Good or Bad
-- Treaty
+- Transfers
+- Promises
+- Economic Experiments
 featured: false
 
 # links:
