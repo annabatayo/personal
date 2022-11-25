@@ -22,7 +22,7 @@ publication_types: ["3"]
 publication: "*Social Science Research Network,* No. 461"
 publication_short: ""
 
-abstract:
+abstract: Climate geoengineering strategies can help reduce the economic and ecological impacts of global warming. However, governing geoengineering is challenging: since climate preferences vary across countries, excessive deployment relative to the socially optimal level is likely. Through a laboratory experiment on a public good or bad game, we study whether side payments can address this governance problem.
 
 tags:
 - Climate Governance
