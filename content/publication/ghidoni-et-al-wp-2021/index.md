@@ -1,16 +1,14 @@
 ---
-title: "Governing Climate Geoengineering: Side-Payments Are Not Enough"
+title: "Generational Solidarity for Global Public Goods"
 authors:
-- Riccardo Ghidoni
 - Anna Lou Abatayo
-- Valentina Bosetti
-- Marco Casari
-- Massimo Tavoni
-date: "2021-02-22T00:00:00Z"
+- Lea Skræp Svenningsen
+- Bo Jellesmark Thorsen
+date: "2022-10-14T00:00:00Z"
 doi: ""
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2021-02-22T00:00:00Z"
+publishDate: "2022-10-14T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -19,23 +17,21 @@ publishDate: "2021-02-22T00:00:00Z"
 publication_types: ["3"]
 
 # Publication name and optional abbreviated publication name.
-publication: "*University of Milan Bicocca Working Paper* No. 461"
+publication: "*Social Science Research Network,* No. 4247437"
 publication_short: ""
 
-abstract: Climate geoengineering strategies can help reduce the economic and ecological impacts of global warming. However, governing geoengineering is challenging: since climate preferences vary across countries, excessive deployment relative to the socially optimal level is likely. Through a laboratory experiment on a public good-or-bad game, we study whether side-payments can address this governance problem. While theoretically effective, our experimental results show only a modest impact of side-payments on outcomes, especially in a multilateral setup. Replacing unstructured bilateral exchanges with a treaty framework simplifies the action space and performs moderately better.
+abstract: Policies, such as those on biodiversity and on climate change, promise to create public goods that transcend national borders and generations. Can such policies command popular support across borders? We conduct an economics laboratory experiment run simultaneously and interactively among individuals in Denmark, Spain, and Ghana. The experiment compares private contributions toward a public good that transcends national borders and generations with contributions to a baseline public good that only does one, the other, or neither. Our results show that, in general, when future generations are unaffected by current public good provisions, contributions toward transnational public goods are lower compared to contributions toward national public goods. The effect switches, however, when future generations are affected, suggesting that a focus on future generation impacts may enhance support for transnational public goods.
 
 tags:
-- Climate Governance
-- Public Good or Bad
-- Transfers
-- Promises
+- Global Public Goods
+- Intercountry Experiments
 - Economic Experiments
 featured: false
 
 # links:
 # - name: ""
 #   url: ""
-url_pdf: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3790706
+url_pdf: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4247437
 url_code: ''
 url_dataset: ''
 url_poster: ''

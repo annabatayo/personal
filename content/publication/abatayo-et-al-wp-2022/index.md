@@ -61,9 +61,3 @@ url_video: ''
 #   Otherwise, set `slides: ""`.
 # slides: example
 ---
-
-Supplementary materials can be found [here](https://www.pnas.org/content/117/24/13393/tab-figures-data). The data comes in four parts and can be downloaded [here](https://www.pnas.org/highwire/filestream/929033/field_highwire_adjunct_files/1/pnas.1916637117.sd01.txt), [here](https://www.pnas.org/highwire/filestream/929033/field_highwire_adjunct_files/1/pnas.1916637117.sd02.txt), [here](https://www.pnas.org/highwire/filestream/929033/field_highwire_adjunct_files/1/pnas.1916637117.sd03.txt), and [here](https://www.pnas.org/highwire/filestream/929033/field_highwire_adjunct_files/1/pnas.1916637117.sd04.txt). 
-
-Read our press release at [Scientific Codex](https://www.sciencecodex.com/human-factor-limits-hope-climate-fixes-648468) and at [Eureka!](https://www.eurekalert.org/pub_releases/2020-06/cf-e-thf052820.php?fbclid=IwAR2A2t10DbKeIbcYo8hMty4m3zckJD0r47gulbkjTbn93R-GROOuDOAQCck#.Xuodb4rRROM.facebook). We were also cited in a news article at [Kudos](https://www.growkudos.com/publications/10.1073%25252Fpnas.1916637117/reader).
-
-Also listen to my interview with [Radio Ecoshock](https://www.ecoshock.org/2020/06/from-extinction-to-climate-engineering.html).
