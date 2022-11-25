@@ -1,14 +1,16 @@
 ---
-title: "Generational Solidarity for Global Public Goods"
+title: "Governing Climate Geoengineering: Side-Payments Are Not Enough"
 authors:
+- Riccardo Ghidoni
 - Anna Lou Abatayo
-- Lea Skræp Svenningsen
-- Bo Jellesmark Thorsen
-date: "2022-10-14T00:00:00Z"
+- Valentina Bosetti
+- Marco Casari
+- Massimo Tavoni
+date: "2021-02-22T00:00:00Z"
 doi: ""
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2022-10-14T00:00:00Z"
+publishDate: "2022-02-22T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
