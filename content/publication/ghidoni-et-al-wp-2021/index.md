@@ -27,11 +27,7 @@ abstract: Climate geoengineering strategies can help reduce the economic and eco
 tags:
 - Climate Governance
 - Public Good or Bad
-- Free-driving
-- Transfers
-- Promises
-- Experiment
-- Coase Theorem
+- Treaty
 featured: false
 
 # links:
