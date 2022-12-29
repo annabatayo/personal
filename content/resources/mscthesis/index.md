@@ -32,14 +32,14 @@ authors:
 - admin
 
 tags:
-- Bacherlor's Thesis
+- Bachelor's Thesis
 - Master's Thesis
 - Environmental Economics
 - Natural Resource Economics
 
 
 categories:
-- Thesis Topic
+- Thesis
 ---
 
 ## Description
