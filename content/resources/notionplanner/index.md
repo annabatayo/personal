@@ -1,9 +1,9 @@
 ---
 title: Notion 2023 Planner
-subtitle: Plan your day, week, month, and year 
+subtitle: Plan your day, week, month, and year using Notion.
 
 # Summary for listings and search engines
-summary: Plan your day, week, month, and year 
+summary: Plan your day, week, month, and year using Notion.
 
 # Link this post with a project
 projects: []
