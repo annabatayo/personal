@@ -31,8 +31,8 @@ featured: false
 # - name: ""
 #   url: ""
 url_pdf: https://doi.org/10.1016/j.ecolecon.2022.107730
-url_code: ''
-url_dataset: ''
+url_code: https://data.mendeley.com/datasets/c2z95m5gty
+url_dataset: https://data.mendeley.com/datasets/c2z95m5gty
 url_poster: ''
 url_project: ''
 url_slides: ''
