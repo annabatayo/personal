@@ -37,6 +37,6 @@
 # To enable, copy your resume/CV to `static/media/resume.pdf` and uncomment the lines below.
  [[main]]
     name = "CV"
-    url = "media/CV_Anna.Abatayo.pdf"
+    url = "media/CV_Abatayo.pdf"
     weight = 60
 
