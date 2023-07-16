@@ -8,7 +8,7 @@ date: "2023-08-01T00:00:00Z"
 doi: "10.1016/j.dib.2023.109324"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2023-07-14T00:00:00Z"
+publishDate: "2023-07-01T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -18,7 +18,7 @@ publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
 publication: "*Data in Brief,* (49)109324"
-publication_short: "DiB"
+publication_short: ""
 
 abstract: We conducted surveys in Denmark, Spain, and Ghana to solicit individual preferences for national and international ecological compensation for forest cover lost in the participant's home country due to the construction of a road. In the same survey, we also solicited individual socio-demographic characteristics and preferences, such as their gender, their risk preferences, whether they think individuals in Denmark, Spain, or Ghana can be trusted, etc. The data is useful for understanding individual preferences for national and international ecological compensation under a net outcomes type biodiversity policy (e.g., “no net loss”). It can also be used to understand how individual preferences and socio-demographic characteristics can be used to understand an individual's choice for ecological compensation.
 
