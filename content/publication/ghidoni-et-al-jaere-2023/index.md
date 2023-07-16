@@ -7,7 +7,7 @@ authors:
 - Marco Casari
 - Massimo Tavoni
 date: "2023-09-01T00:00:00Z"
-doi: "10.1086/724286"
+doi: ""
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2023-07-17T00:00:00Z"
