@@ -6,11 +6,11 @@ authors:
 - Valentina Bosetti
 - Marco Casari
 - Massimo Tavoni
-date: "2021-02-22T00:00:00Z"
-doi: ""
+date: "2023-09-01T00:00:00Z"
+doi: "10.1086/724286"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2022-02-22T00:00:00Z"
+publishDate: "2023-07-15T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -19,7 +19,7 @@ publishDate: "2022-02-22T00:00:00Z"
 publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
-publication: "*JAERE,* No. 461"
+publication: "*Journal of the Association of Environmental and Resource Economists,* 10(5)"
 publication_short: ""
 
 abstract: Climate geoengineering strategies can help reduce the economic and ecological impacts of global warming. However, governing geoengineering is challenging. Since climate preferences vary across countries, excessive deployment relative to the socially optimal level is likely. Through a laboratory experiment on a public good-or-bad game, we study whether side-payments can address this governance problem. While theoretically effective, our experimental results show only a modest impact of side-payments on outcomes, especially in a multilateral setup. Replacing unstructured bilateral exchanges with a treaty framework simplifies the action space and performs moderately better.
@@ -37,7 +37,7 @@ featured: false
 # links:
 # - name: ""
 #   url: ""
-url_pdf: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3790706
+url_pdf: https://www.journals.uchicago.edu/doi/10.1086/724286
 url_code: ''
 url_dataset: ''
 url_poster: ''
