@@ -81,5 +81,7 @@ highlight_name: false
 I am an Assistant Professor with the <a href="https://www.wur.nl/en/Research-Results/Chair-groups/Social-Sciences/Environmental-Economics-and-Natural-Resources-Group.htm">Environmental Economics and Natural Resources Group</a>, Section Economics, Wageningen University and Research. My research looks at the interaction of human behavior and the environment. I consider myself an applied microeconomist with a keen interest in understanding environmental and natural resource dilemmas, specifically those related to cooperation. I am currently working on issues related to common pool resource management, biodiversity conservation, and climate change. I primarily use experimental economics and survey methodologies. 
 
 {{< icon name="download" pack="fas" >}} Download my {{< staticref "media/CV_Anna.Abatayo.pdf" "newtab" >}}CV{{< /staticref >}}. 
+
 {{< icon name="eye" pack="fas" >}} View my <a href="https://www.wur.nl/en/persons/anna-lou-al-anna-lou-abatayo.htm">profile at ENR Group</a>. 
+
 {{< icon name="eye" pack="fas" >}} View my <a href="https://research.wur.nl/en/persons/anna-abatayo">Research @ WUR</a>.
