@@ -25,8 +25,8 @@ content:
   # To filter by a specific tag, set `tag` to an existing tag name.
   # To remove the toolbar, delete the entire `filter_button` block.
   filter_button:
-  - name: Commons Pool Resources
-    tag: Commons Pool Resources    
+  - name: Commons Pool Resource
+    tag: Commons Pool Resource    
   - name: Conservation
     tag: Conservation    
   - name: Climate Change
