@@ -40,3 +40,7 @@
     url = "media/CV_Anna.Abatayo.pdf"
     weight = 60
 
+[[main]]
+    name = "Test"
+    url = "#project"
+    weight = 70
