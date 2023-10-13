@@ -1,8 +1,9 @@
 ---
 title: Trade-offs Between Geoengineering and Mitigation
-summary: TBD
+summary: This project examines the trade-offs between climate engineering and mitigation
 tags:
 - Climate Change
+- Climate Engineering
 date: "2023-08-01T00:00:00Z"
 
 # Optional external URL for project (replaces project detail page).
@@ -13,10 +14,10 @@ image:
   focal_point: Smart
 
 links:
-- icon: twitter
-  icon_pack: fab
-  name: Follow
-  url: https://twitter.com/georgecushen
+#- icon: twitter
+#  icon_pack: fab
+#  name: Follow
+#  url: https://twitter.com/georgecushen
 url_code: ""
 url_pdf: ""
 url_slides: ""
@@ -30,4 +31,4 @@ url_video: ""
 #slides: example
 ---
 
-Write something about the project here.
+This project examines the trade-offs between climate engineering and mitigation.

@@ -25,14 +25,14 @@ content:
   # To filter by a specific tag, set `tag` to an existing tag name.
   # To remove the toolbar, delete the entire `filter_button` block.
   filter_button:
-  - name: All
-    tag: '*'
-  - name: Biodiversity Conservation
-    tag: Biodiversity Conservation    
+  - name: Commons Pool Resources
+    tag: Commons Pool Resources    
+  - name: Conservation
+    tag: Conservation    
   - name: Climate Change
     tag: Climate Change
-  - name: Commons Pool Resource Management
-    tag: Commons Pool Resource Management
+  - name: All
+    tag: '*'    
 
 design:
   # Choose how many columns the section has. Valid values: '1' or '2'.
