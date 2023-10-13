@@ -1,0 +1,48 @@
+---
+title: Notion Yearly Planner
+subtitle: An academic planner template you can use as is or customize as you please.
+
+# Summary for listings and search engines
+summary: An academic planner template you can use as is or customize as you please.
+
+# Link this post with a project
+projects: []
+
+# Date published
+date: "2023-10-13T00:00:00Z"
+
+# Date updated
+lastmod: "2023-10-13T00:00:00Z"
+
+# Is this an unpublished draft?
+draft: false
+
+# Show this page in the Featured widget?
+featured: false
+
+# Featured image
+# Place an image named `featured.jpg/png` in this page's folder and customize its options here.
+image:
+  caption: 'Image credit: **Anna Lou Abatayo**'
+  focal_point: ""
+  placement: 2
+  preview_only: false
+
+authors:
+- admin
+
+tags:
+- Notion
+- Planner
+
+
+categories:
+- Organization
+---
+
+## Description
+Looking for a digital planner to help you keep track of your goals and list of things to do? Look no further. Drawing inspiration from {{< ref "https://bulletjournal.com/" "newtab" >}}Bujo{{< /ref >}} and from various planner templates available online, I took what I thought were helpful and created my own template. 
+
+To view the template, click {{< ref "https://fire-falcon-ec8.notion.site/Planner-2024-c4e2344458284911a67b39876a59c270?pvs=4" "newtab" >}}here{{< /ref >}}. To download it for personal use, click "Duplicate" (upper right) when viewing the template. Once you have duplicated the template and it is now saved into your Notion account, you are then free to customize as you please. 
+
+I hope the template helps you plan your academic life like it has helped plan mine. I welcome comments and suggestions for improvement. If you have duplicated my 2023 template, you will notice that I simplified quite a bit. 
