@@ -41,8 +41,8 @@ categories:
 ---
 
 ## Description
-Looking for a digital planner to help you keep track of your goals and list of things to do? Look no further. Drawing inspiration from {{< ref "https://bulletjournal.com/" "newtab" >}}Bujo{{< /ref >}} and from various planner templates available online, I took what I thought were helpful and created my own template. 
+Looking for a digital planner to help you keep track of your goals and list of things to do? Look no further. Drawing inspiration from {{<a href="https://bulletjournal.com/" "newtab" >}}Bujo{{< /a >}} and from various planner templates available online, I took what I thought were helpful and created my own template. 
 
-To view the template, click {{< ref "https://fire-falcon-ec8.notion.site/Planner-2024-c4e2344458284911a67b39876a59c270?pvs=4" "newtab" >}}here{{< /ref >}}. To download it for personal use, click "Duplicate" (upper right) when viewing the template. Once you have duplicated the template and it is now saved into your Notion account, you are then free to customize as you please. 
+To view the template, click {{<a href="https://fire-falcon-ec8.notion.site/Planner-2024-c4e2344458284911a67b39876a59c270?pvs=4" "newtab" >}}here{{< /a >}}. To download it for personal use, click "Duplicate" (upper right) when viewing the template. Once you have duplicated the template and it is now saved into your Notion account, you are then free to customize as you please. 
 
 I hope the template helps you plan your academic life like it has helped plan mine. I welcome comments and suggestions for improvement. If you have duplicated my 2023 template, you will notice that I simplified quite a bit. Unfortunately, the planner is only available in light mode (i.e., you can use it in dark mode, but it does not look good). I am still in the process of creating a similar template in dark mode.
