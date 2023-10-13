@@ -27,12 +27,12 @@ content:
   filter_button:
   - name: All
     tag: '*'
+  - name: Biodiversity Conservation
+    tag: Biodiversity Conservation    
   - name: Climate Change
     tag: Climate Change
-  - name: Conservation
-    tag: Conservation
-  - name: Commons Management
-    tag: Commons Management
+  - name: Commons Pool Resource Management
+    tag: Commons Pool Resource Management
 
 design:
   # Choose how many columns the section has. Valid values: '1' or '2'.
@@ -43,7 +43,7 @@ design:
   #   2 = Compact
   #   3 = Card
   #   5 = Showcase
-  view: 2
+  view: 3
 
   # For Showcase view, flip alternate rows?
   flip_alt_rows: false
