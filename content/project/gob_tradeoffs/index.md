@@ -1,6 +1,6 @@
 ---
 title: Strategic Economic Trade-offs Between Climate Mitigation and Geoengineering
-summary: This project explore the trade-offs between climate mitigation and climate engineering.
+summary: This project explores the trade-offs between climate mitigation and climate engineering.
 tags:
 - Climate Change
 - Climate Engineering
