@@ -4,6 +4,7 @@ summary: This project explore the trade-offs between climate mitigation and clim
 tags:
 - Climate Change
 - Climate Engineering
+- Geoengineering
 date: "2023-08-01T00:00:00Z"
 
 # Optional external URL for project (replaces project detail page).
