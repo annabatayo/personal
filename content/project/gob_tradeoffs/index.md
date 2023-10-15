@@ -1,6 +1,6 @@
 ---
-title: Trade-offs Between Geoengineering and Mitigation
-summary: This project examines the trade-offs between climate engineering and mitigation
+title: Strategic Economic Trade-offs Between Climate Mitigation and Geoengineering
+summary: This project explore the trade-offs between climate mitigation and climate engineering.
 tags:
 - Climate Change
 - Climate Engineering
@@ -10,7 +10,7 @@ date: "2023-08-01T00:00:00Z"
 external_link: ""
 
 image:
-  caption: Photo by rawpixel on Unsplash
+  caption: Photo by Anna Lou Abatayo
   focal_point: Smart
 
 links:
@@ -18,10 +18,10 @@ links:
 #  icon_pack: fab
 #  name: Follow
 #  url: https://twitter.com/georgecushen
-url_code: ""
-url_pdf: ""
-url_slides: ""
-url_video: ""
+#url_code: ""
+#url_pdf: ""
+#url_slides: ""
+#url_video: ""
 
 # Slides (optional).
 #   Associate this project with Markdown slides.
@@ -31,4 +31,4 @@ url_video: ""
 #slides: example
 ---
 
-This project examines the trade-offs between climate engineering and mitigation.
+The negative consequences of climate change have led to increased technical research on the possibility of manipulating the planet’s climate to create global cooling (i.e., geoengineering). Will the existence of such a technology lead to a decline in efforts to reduce the production of greenhouse gas emissions? Will asymmetry in preferences for global cooling lead to miscoordination? And can pledges or promises lead to better coordination? 
