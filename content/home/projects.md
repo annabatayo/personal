@@ -29,7 +29,7 @@ content:
     tag: Commons
   - name: Conservation
     tag: Conservation    
-  - name: Climate Change
+  - name: Climate
     tag: Climate Change
   - name: All
     tag: '*'     
