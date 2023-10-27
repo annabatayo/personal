@@ -1,5 +1,5 @@
 ---
-title: Trade-offs: Climate Mitigation vs. Geoengineering
+title: Trade-offs Between Climate Mitigation and Geoengineering
 summary: This project explores the trade-offs between climate mitigation and climate engineering.
 tags:
 - Climate Change
