@@ -2,11 +2,11 @@
 title: Heterogeneity and Cooperation
 summary: This project looks how the implications of heterogeneity on cooperative behavior.
 tags:
-- Cooperation
-- Heterogeneity
 - Commons
 - Conservation
 - Climate Change
+- Cooperation
+- Heterogeneity
 - Coordination
 date: "2023-10-27T00:00:00Z"
 
@@ -14,7 +14,7 @@ date: "2023-10-27T00:00:00Z"
 external_link: ""
 
 image:
-  caption: Photo by Anna Lou Abatayo
+  caption: Illustrated by Anna Lou Abatayo
   focal_point: Smart
 
 links:

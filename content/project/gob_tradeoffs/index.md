@@ -11,7 +11,7 @@ date: "2023-08-01T00:00:00Z"
 external_link: ""
 
 image:
-  caption: Photo by Anna Lou Abatayo
+  caption: Illustrated by Anna Lou Abatayo
   focal_point: Smart
 
 links:
