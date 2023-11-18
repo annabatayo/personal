@@ -1,6 +1,6 @@
 ---
 title: Heterogeneity and Cooperation
-summary: This project looks how the implications of heterogeneity on cooperative behavior.
+summary: This project looks at the implications of heterogeneity on cooperative behavior.
 tags:
 - Commons
 - Conservation

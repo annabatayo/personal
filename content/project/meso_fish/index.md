@@ -1,6 +1,6 @@
 ---
 title: Fishing the Mesopealgic Zone
-summary: This project looks how the implications of heterogeneity on cooperative behavior.
+summary: This project looks at individual decision-making in the light of the risks associated with exploiting the mesopelagic zone. 
 tags:
 - Commons
 - Mesopelagic
