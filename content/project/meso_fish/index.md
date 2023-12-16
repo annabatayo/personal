@@ -1,6 +1,6 @@
 ---
 title: Fishing the Mesopealgic Zone
-summary: This project examines decision-making in light of the risks associated with exploiting the mesopelagic zone. 
+summary: We look at decision-making under risks for exploiting the mesopelagic zone.
 tags:
 - Commons
 - Mesopelagic
