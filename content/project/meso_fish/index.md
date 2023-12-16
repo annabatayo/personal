@@ -1,6 +1,6 @@
 ---
 title: Fishing the Mesopealgic Zone
-summary: We look at decision-making under risks for exploiting the mesopelagic zone.
+summary: We look at decision-making under risk with regard to exploiting the mesopelagic zone.
 tags:
 - Commons
 - Mesopelagic
