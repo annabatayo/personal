@@ -1,6 +1,6 @@
 ---
 title: Nature-Based Solutions
-summary: This project analyzes the effects of nature-based solutions on society.
+summary: We analyze the effects of specific nature-based solutions on individuals, communities, and society.
 tags:
 - Conservation
 - Climate Change
