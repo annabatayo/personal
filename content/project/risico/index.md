@@ -1,6 +1,6 @@
 ---
 title: Climate Change Risk and Uncertainty
-summary: We explore the role of risk and uncertainty on climate change policy making. 
+summary: We explore the role of risk and uncertainty on climate change.
 tags:
 - Climate Change
 - Geoengineering
@@ -32,4 +32,11 @@ links:
 #slides: example
 ---
 
-xxx
+This project focuses on the role that risk and uncertainty play when it comes to the way we conceptualize, model, and frame the climate change. What are key risk and uncertainty perception issues and “biases” when we face climate change and under what instances should they be included in normative analyses of climate change? How can we map these “alternative” representations of uncertainty and risk perception into integrated assessment models and how will these affect the normative predicaments of these models? How can we communicate and frame uncertainty itself, as well as results of stochastic analyses, in a way that help us reducing those biases that have no normative role, but arise from our limited attentional and information processing capacity? 
+
+<h2>Funding</h2>
+
+<ul>
+  <li> Valentina Bosetti, European Research Council Starting Grant </li>
+</ul>  
+
