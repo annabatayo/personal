@@ -1,5 +1,5 @@
 ---
-title: Climate Change: Risk and Uncertainty
+title: Climate Change Risk and Uncertainty
 summary: We explore the role of risk and uncertainty on climate change policy making. 
 tags:
 - Climate Change
