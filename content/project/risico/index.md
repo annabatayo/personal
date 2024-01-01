@@ -37,6 +37,10 @@ This project focuses on the role that risk and uncertainty play when it comes to
 <h2>Funding</h2>
 
 <ul>
-  <li> Valentina Bosetti, European Research Council Starting Grant </li>
+  <li> Valentina Bosetti, European Research Council Starting Grant (<a href="https://mypage.unibocconi.eu/valentinabosetti/index.php?IdUte=154318&idr=21608&lingua=eng">RISICO</a>) </li>
 </ul>  
+
+<h2>Collaborators</h2>
+
+
 
