@@ -18,11 +18,6 @@
   url = "teaching/"
   weight = 30
 
-#[[main]]
-#  name = ""
-#  url = "#slides"
-#  weight = 30
-
 [[main]]
   name = "PROJECTS"
   url = "#projects"
@@ -44,3 +39,8 @@
     name = "CV"
     url = "media/CV_Anna.Abatayo.pdf"
     weight = 70
+
+[[main]]
+  name = "Slides"
+  url = "#slides"
+  weight = 80
