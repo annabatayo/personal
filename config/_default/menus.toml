@@ -19,9 +19,9 @@
   weight = 30
 
 #[[main]]
-#  name = "Publications"
-#  url = "#featured"
-#  weight = 50
+#  name = ""
+#  url = "#slides"
+#  weight = 30
 
 [[main]]
   name = "PROJECTS"
