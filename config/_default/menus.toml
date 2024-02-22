@@ -40,7 +40,3 @@
     url = "media/CV_Anna.Abatayo.pdf"
     weight = 70
 
-[[main]]
-  name = "Slides"
-  url = "#slides"
-  weight = 80
