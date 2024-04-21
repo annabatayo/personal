@@ -2,8 +2,8 @@
 title: Climate Adaptation and Flood Risk
 summary: This project examines adaptation from increased risk of flooding due to climate change
 tags:
-- Conservation
-- Protected Areas
+- Climate
+- Flood Riskj
 date: "2024-04-20T00:00:00Z"
 
 # Optional external URL for project (replaces project detail page).
