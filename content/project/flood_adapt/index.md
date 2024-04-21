@@ -1,5 +1,5 @@
 ---
-title: Flood Adaptation
+title: Climate Adaptation and Flood Risk
 summary: This project examines adaptation from increased risk of flooding due to climate change
 tags:
 - Conservation
