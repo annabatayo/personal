@@ -1,6 +1,6 @@
 ---
-title: Protected Areas
-summary: This project examines the effects of terrestrial and marine protected areas on individual and community welfare.
+title: Biodiversity Conservation and Protected Areas
+summary: This project examines the effects of protected areas on individual and community welfare.
 tags:
 - Conservation
 - Protected Areas
