@@ -64,5 +64,3 @@ url_video: ''
 #   Otherwise, set `slides: ""`.
 # slides: example
 ---
-
-#Supplementary materials can be found #[here](https://www.tandfonline.com/doi/suppl/10.1080/13504851.2017.1363857/suppl_file/rael_a_1363857#_sm4848.pdf).
