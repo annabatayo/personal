@@ -4,6 +4,7 @@ summary: This project examines the effects of protected areas on individual and 
 tags:
 - Conservation
 - Protected Areas
+- Biodiversity
 date: "2023-10-05T00:00:00Z"
 
 # Optional external URL for project (replaces project detail page).

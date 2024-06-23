@@ -2,8 +2,10 @@
 title: Fishing the Mesopelagic Zone
 summary: We look at decision-making under risk with regard to exploiting the mesopelagic zone.
 tags:
-- Commons
+- Commons Management
+- Common Pool Resources
 - Mesopelagic
+- Marine Resources
 date: "2023-11-18T00:00:00Z"
 
 # Optional external URL for project (replaces project detail page).

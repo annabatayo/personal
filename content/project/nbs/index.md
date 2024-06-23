@@ -32,4 +32,5 @@ links:
 #slides: example
 ---
 
-xxx
+Nature-based solutions have gained prominence for their potential to enhance climate resilience and offer multiple co-benefits. Nevertheless, there is insufficient empirical support regarding the efficacy of nature-based solutions to address compound and cascading risks, particularly in terms of their
+associated co-benefits and consequent socioeconomic winners and losers. This project examines who the winners and losers are of nature-based solutions. 
