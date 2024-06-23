@@ -7,7 +7,7 @@ authors:
 - Ans Vercammen
 - Bonnie C. Wintle
 - Anna Lou Abatayo
-- et al.
+- and others
 date: "2024-06-15T00:00:00Z"
 doi: ""
 
@@ -24,24 +24,21 @@ publication_types: ["2"]
 publication: "*Nature Human Behaviour,* Forthcoming"
 publication_short: ""
 
-abstract: Replications are important for assessing the reliability of published findings. However, they are costly, and it is infeasible to replicate everything. Accurate, fast, lower-cost alternatives such as eliciting predictions could accelerate assessment for rapid policy implementation in a crisis. We elicited judgments from participants on 100 claims from preprints about an emerging area of research (COVID-19 pandemic) using an interactive structured elicitation protocol, and we conducted 29 new high-powered replications. After interacting with their peers, participant groups with lower task expertise ('beginners') updated their estimates and confidence in their judgements significantly more than groups with greater task expertise ('experienced'). 
+abstract: Replications are important for assessing the reliability of published findings. However, they are costly, and it is infeasible to replicate everything. Accurate, fast, lower-cost alternatives such as eliciting predictions could accelerate assessment for rapid policy implementation in a crisis. We elicited judgments from participants on 100 claims from preprints about an emerging area of research (COVID-19 pandemic) using an interactive structured elicitation protocol, and we conducted 29 new high-powered replications. After interacting with their peers, participant groups with lower task expertise ('beginners') updated their estimates and confidence in their judgements significantly more than groups with greater task expertise ('experienced'). For experienced individuals, the average accuracy was 0.57 (95-percent CI: [0.53, 0.61]) after interaction, and they correctly classified 61% of claims; beginners' average accuracy was 0.58 (95-percent CI: [0.54, 0.62]), correctly classifying 69 percent of claims. 
 
 tags:
-- Public Goods
-- Public Bads
-- Cooperation
-- Heterogeneity
-- Nudge
+- Open Science
+- Replication
 featured: false
 
 # links:
 # - name: ""
 #   url: ""
-url_pdf: https://onlinelibrary.wiley.com/doi/10.1111/caje.12713
-url_code: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/Z1ZZHT
-url_dataset: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/Z1ZZHT
+url_pdf: ''
+url_code: ''
+url_dataset: ''
 url_poster: ''
-url_project: 'https://annabatayo.com/project/het_coop/'
+url_project: ''
 url_slides: ''
 url_source: ''
 url_video: ''
