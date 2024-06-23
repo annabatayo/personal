@@ -3,11 +3,11 @@ title: "Public Goods and Bads with Vulnerable Individuals: How Information and S
 authors:
 - Anna Lou Abatayo
 - Tongzhe Li
-date: "2023-10-22T00:00:00Z"
+date: "2024-02-01T00:00:00Z"
 doi: ""
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2023-10-22T00:00:00Z"
+publishDate: "2024-02-01T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -16,7 +16,7 @@ publishDate: "2023-10-22T00:00:00Z"
 publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
-publication: "*Canadian Journal of Economics,* forthcoming"
+publication: "*Canadian Journal of Economics,* 57(2): 556-587"
 publication_short: ""
 
 abstract: In a diverse society, heterogeneous returns to public goods (PG) and bads (PB) are more often the rule rather than the exception, and often the returns from the public pool are such that individuals who are most affected no longer have incentives to free ride on others. We consider this setup through a laboratory experiment, and investigate how  heterogeneity of marginal per capita returns (MPCRs) affect economic cooperation in both PG and PB games. We also examine whether information on heterogeneity - no information, information, and information with a plea to help those who are most affected by the public pool - changes cooperation. Our results show that information regarding the heterogeneity does not change individual behavior in both PG and PB games. However, a social plea to help individuals with MPCRs of 1.20 increases average group efficiency. Average individual contributions under the social plea treatment are either maintained or increased. Those with MPCRs of 1.20 are more cooperative than their counterparts but not as completely as theoretically predicted. The exact same individual is also more cooperative under a PG game than under a PB game; a result that remains unchanged whether MPCRs are homogeneous or heterogeneous.
@@ -32,11 +32,11 @@ featured: false
 # links:
 # - name: ""
 #   url: ""
-url_pdf: ''
-url_code: ''
-url_dataset: ''
+url_pdf: https://onlinelibrary.wiley.com/doi/10.1111/caje.12713
+url_code: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/Z1ZZHT
+url_dataset: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/Z1ZZHT
 url_poster: ''
-url_project: ''
+url_project: 'https://annabatayo.com/project/het_coop/'
 url_slides: ''
 url_source: ''
 url_video: ''

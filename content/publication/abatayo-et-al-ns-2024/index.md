@@ -35,10 +35,10 @@ featured: false
 # - name: ""
 #   url: ""
 url_pdf: https://www.nature.com/articles/s41893-024-01274-1
-url_code: ''
+url_code: https://doi.org/10.6084/m9.figshare.23716650
 url_dataset: https://doi.org/10.6084/m9.figshare.23716650
 url_poster: ''
-url_project: ''
+url_project: https://annabatayo.com/project/protect_area/
 url_slides: ''
 url_source: ''
 url_video: ''
