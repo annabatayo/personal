@@ -2,6 +2,7 @@
 title: Fishing the Mesopelagic Zone
 summary: We look at decision-making under risk with regard to exploiting the mesopelagic zone.
 tags:
+- Commons
 - Commons Management
 - Common Pool Resources
 - Mesopelagic
