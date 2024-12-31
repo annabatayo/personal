@@ -3,7 +3,7 @@ title: "Prepayment, Salience, and Welfare"
 authors:
 - Imelda
 - Anna Lou Abatayo
-- Budy Resusodarmo
+- Budy Resosudarmo
 date: "2024-12-16T00:00:00Z"
 doi: ""
 
