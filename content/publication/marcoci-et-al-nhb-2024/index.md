@@ -24,7 +24,7 @@ publication_types: ["2"]
 publication: "*Nature Human Behaviour,* 1-18"
 publication_short: ""
 
-abstract: Replications are important for assessing the reliability of published findings.
+# abstract: Replications are important for assessing the reliability of published findings.
 However, they are costly, and it is infeasible to replicate everything. Accurate, fast, 
 lower-cost alternatives such as eliciting predictions could accelerate assessment for 
 rapid policy implementation in a crisis and help guide a more efficient allocation 
