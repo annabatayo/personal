@@ -34,9 +34,9 @@ using an interactive structured elicitation protocol, and we conducted 29 new
 high-powered replications. After interacting with their peers, participant 
 groups with lower task expertise ("beginners") updated their estimates and 
 confidence in their judgements significantly more than groups with greater task 
-expertise ("experienced""). For experienced individuals, the average accuracy 
+expertise ("experienced"). For experienced individuals, the average accuracy 
 was 0.57 after interaction, and they correctly classified 61% of claims; 
-beginners' average accuracy was 0.58 (95% CI: [0.54, 0.62]), correctly 
+beginners' average accuracy was 0.58, correctly 
 classifying 69% of claims. The difference in accuracy between groups was not 
 statistically significant and their judgements on the full set of claims were 
 correlated. These results suggest that both beginners and more-experienced 
