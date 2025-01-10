@@ -1,5 +1,5 @@
 ---
-title: Climate Mitigation vs. Climate Engineering
+title: Climate Engineering in the Climate Porfolio
 summary: This project explores the trade-offs between climate mitigation and climate engineering.
 tags:
 - Climate Change
