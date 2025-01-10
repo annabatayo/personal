@@ -1,6 +1,6 @@
 ---
 title: Open Science and Meta-Analyses
-summary: We look at how open science practices acan enhance robustness of conclusions.
+summary: We look at how open science practices can enhance robustness of conclusions.
 tags:
 - Commons
 - Climate Change
