@@ -1,5 +1,5 @@
 ---
-title: Climate Engineering in the Climate Porfolio
+title: Climate Engineering (Geoengineering)
 summary: This project explores the trade-offs between climate mitigation and climate engineering.
 tags:
 - Climate Change
