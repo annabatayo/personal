@@ -1,5 +1,5 @@
 ---
-title: Thesis Brochure
+title: ENR Thesis Brochure
 subtitle: Potential topics for BSc and MSc students doing their thesis with the Environmental Economics and Natural Resources (ENR) Group.
 
 # Summary for listings and search engines
@@ -12,7 +12,7 @@ projects: []
 date: "2020-09-20T00:00:00Z"
 
 # Date updated
-lastmod: "2022-07-10T00:00:00Z"
+lastmod: "2025-07-19T00:00:00Z"
 
 # Is this an unpublished draft?
 draft: false
@@ -39,11 +39,12 @@ tags:
 
 
 categories:
-- Thesis
+- Research
 ---
 
 ## Description
 Doing your thesis with the ENR group and thinking about or searching for a thesis topic? Feel free to approach me with your thesis ideas and we can unpack them together. You may also get inspiration by looking at potential topics from the ENR Thesis Brochure below. 
 
-{{< icon name="download" pack="fas" >}} Download the ENR Thesis Brochure {{< staticref "media/ENR thesis brochure.pdf" "newtab" >}}here{{< /staticref >}}.
+{{< icon name="download" pack="fas" >}} Download the ENR Thesis Brochure for 2025 {{< staticref "media/ENR thesis brochure_2025.pdf" "newtab" >}}here{{< /staticref >}}.
+{{< icon name="download" pack="fas" >}} Download the ENR Thesis Brochure for 2022 {{< staticref "media/ENR thesis brochure_2022.pdf" "newtab" >}}here{{< /staticref >}}.
 
