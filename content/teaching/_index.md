@@ -16,7 +16,8 @@ type: page
 Lecturer
 ---
 
-- Economics of the Environment in Long Run Perspective (Grad), Period 5 2023-2024, Wageningen University
+- Marine Economics (UG), Period 5 2024-2025, Wageningen University
+- Economics of the Environment in Long Run Perspective (Grad), Period 5 2023-2025, Wageningen University
 - Climate Governance (Grad), Period 5 2022-2024, Wageningen University
 - Central Themes in Economics of Development (Grad), Period 5 2022-2024, Wageningen University
 - Environmental Economics in Practice (UG), Period 6 2022, Wageningen University
