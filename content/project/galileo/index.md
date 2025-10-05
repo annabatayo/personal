@@ -1,6 +1,6 @@
 ---
-title: Agroforestry in Africa
-summary: This project explores the trade-offs between climate mitigation and climate engineering.
+title: Agroforestry for a Resilient Africa
+summary: This study examines the trade-offs between agricultural productivity, household welfare, and environmental sustainability in the adoption of agroforestry.
 tags:
 - Conservation
 - Climate Change
@@ -8,7 +8,7 @@ tags:
 date: "2025-01-01T00:00:00Z"
 
 # Optional external URL for project (replaces project detail page).
-external_link: https://galileo-project.eu/
+external_link: ""
 
 image:
   caption: Illustrated by QPLAN
