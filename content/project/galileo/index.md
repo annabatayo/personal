@@ -1,6 +1,6 @@
 ---
 title: Agroforestry for a Resilient Africa
-summary: This study examines the trade-offs between agricultural productivity, household welfare, and environmental sustainability in the adoption of agroforestry.
+summary: We examine trade-offs between agricultural productivity, household welfare, and sustainability.
 tags:
 - Conservation
 - Climate Change
