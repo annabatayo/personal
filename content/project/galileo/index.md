@@ -1,6 +1,6 @@
 ---
 title: Agroforestry for a Resilient Africa
-summary: We examine trade-offs between agricultural productivity, household welfare, and sustainability.
+summary: We examine trade-offs between agricultural productivity and conservation.
 tags:
 - Conservation
 - Climate Change
