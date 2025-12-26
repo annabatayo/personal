@@ -22,8 +22,7 @@ publication_types: ["2"]
 publication: "forthcoming, *Nature*"
 publication_short: ""
 
-abstract: 
-We attempted replications of 274 claims of positive results from 164 quantitative papers published from 2009 to 2018 in 54 journals in the social and behavioral sciences. 
+abstract: We attempted replications of 274 claims of positive results from 164 quantitative papers published from 2009 to 2018 in 54 journals in the social and behavioral sciences. 
 
 #Replications were high-powered on average to detect the original effect size (Median = 99.6\%), 
 
