@@ -5,7 +5,7 @@ tags:
 - Conservation
 - Protected Areas
 - Biodiversity
-date: "2026-06-01T00:00:00Z"
+date: "2026-05-20T00:00:00Z"
 
 # Optional external URL for project (replaces project detail page).
 external_link: ""
