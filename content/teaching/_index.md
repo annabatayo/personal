@@ -16,7 +16,9 @@ type: page
 Lecturer
 ---
 
-- Marine Economics (UG), Period 5 2024-2025, Wageningen University
+- Environmental Economics for Environmental Sciences (UG), Period 5 2005-2026, Wageningen University
+- Environmental Economics for Environmental Sciences (UG), Period 2 2005-2026, Wageningen University
+- Marine Economics (UG), Period 5 2024-2026, Wageningen University
 - Economics of the Environment in Long Run Perspective (Grad), Period 5 2023-2025, Wageningen University
 - Climate Governance (Grad), Period 5 2022-2024, Wageningen University
 - Central Themes in Economics of Development (Grad), Period 5 2022-2024, Wageningen University
@@ -35,6 +37,7 @@ Lecturer
 
 Guest Lecturer
 ---
+- Development Economics (Grad), Period 4, Utrecht University
 - Economics (UG), Period 2 2022-2023, Wageningen University
 - Climate Governance (Grad), Period 5 2021, Wageningen University
 - Experimental Economics (Grad), Spring 2021, University of Hawai'i at Mānoa
