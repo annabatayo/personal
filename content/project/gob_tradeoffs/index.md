@@ -1,5 +1,5 @@
 ---
-title: Strategic Trade-offs of Climate Engineering
+title: Strategic Trade-offs of Geoengineering
 summary: This project examines how emerging technologies reshape cooperation.
 tags:
 - Climate Change
