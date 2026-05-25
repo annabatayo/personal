@@ -1,7 +1,8 @@
 ---
-title: Conservation and Protected Areas
-summary: This project examines the effects of protected areas on individual and community welfare.
+title: Climate Adaptation and Protected Areas
+summary: We study the effects of conservation and climate change on community resilience.
 tags:
+- Climate
 - Conservation
 - Protected Areas
 - Biodiversity
@@ -32,4 +33,4 @@ links:
 #slides: example
 ---
 
-Nearly 190 countries aiming to halt the decline in biodiversity agreed to conserve 30\% of the planet's land and seas by 2030 in the recent COP15 Biodiversity Talks in Montreal. But while this this a big step for nature, very little has been done to understand how this will impact individuals and communities. Will conservation lead to increased inequality, as protected areas are created closer to richer and more educated communities? Who gains and who loses? Will there be differences in who gains and who loses from the creation of protected areas when comparing developed and developing countries? 
+Conservation policies can generate important environmental benefits, but their social and economic consequences remain unevenly understood, particularly under increasing climate change pressures. Who benefits from protected areas, and who bears their costs? Do conservation policies reduce climate vulnerability and improve well-being, or can they reinforce existing inequalities across communities? This project examines the distributional impacts of protected areas, with a focus on climate resilience, livelihoods, inequality, and the socioeconomic winners and losers associated with conservation interventions. This project is funded by the Dutch Starter and Incentive Grant.

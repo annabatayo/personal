@@ -1,6 +1,6 @@
 ---
-title: Climate Engineering (Geoengineering)
-summary: This project explores the trade-offs between climate mitigation and climate engineering.
+title: Strategic Trade-offs of Climate Engineering
+summary: This project examines how emerging technologies reshape cooperation.
 tags:
 - Climate Change
 - Climate Engineering
@@ -32,4 +32,6 @@ links:
 #slides: example
 ---
 
-The negative consequences of climate change have led to increased technical research on the possibility of manipulating the planet’s climate to create global cooling (i.e., geoengineering). Will the existence of such a technology lead to a decline in efforts to reduce the production of greenhouse gas emissions? Will asymmetry in preferences for global cooling lead to miscoordination? And can pledges or promises lead to better coordination? 
+Climate change and biodiversity loss are driving growing interest in emerging technologies designed to manage environmental change. From geoengineering and mesopelagic fishing to novel conservation interventions, these technologies create new challenges for global governance. How do countries coordinate when preferences over environmental outcomes differ? Do technological solutions weaken incentives for mitigation? And under what conditions can international institutions, pledges, and agreements sustain cooperation? This project is funded by the NWO XS grant [406.XS.01.073](https://www.nwo.nl/en/projects/406xs01073).
+
+
