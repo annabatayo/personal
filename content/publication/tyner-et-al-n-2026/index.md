@@ -35,8 +35,8 @@ featured: false
 # - name: ""
 #   url: ""
  url_pdf: https://www.nature.com/articles/s41586-025-10078-y
-# url_code: https://osf.io/g5sny/
-# url_dataset: https://osf.io/g5sny/
+ url_code: https://osf.io/g5sny/
+ url_dataset: https://osf.io/g5sny/
 url_poster: ''
 url_project: ''
 url_slides: ''
