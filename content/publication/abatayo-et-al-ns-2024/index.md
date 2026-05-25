@@ -20,7 +20,7 @@ publication_types: ["2"]
 publication: "*Nature Sustainability* : 1-5"
 publication_short: ""
 
-abstract: The United States, like most other nations, has committed to protecting 30% of its land and oceans by 2030—known as 30-by-30—concurrent with societal goals such as reversing ‘inequitable access to the outdoors’. Although protected areas (PAs) in the United States are generally closer to wealthier and less racially diverse neighbourhoods, we find that marine PAs are closer to wealthier but more racially diverse neighbourhoods compared with terrestrial PAs. Achieving 30-by-30 may exacerbate inequitable access to nature because it will require more PAs inland, instead of near diverse coastal cities.
+abstract: The United States, like most other nations, has committed to protecting 30\% of its land and oceans by 2030 -- known as 30-by-30 -- concurrent with societal goals such as reversing ‘inequitable access to the outdoors’. Although protected areas (PAs) in the United States are generally closer to wealthier and less racially diverse neighbourhoods, we find that marine PAs are closer to wealthier but more racially diverse neighbourhoods compared with terrestrial PAs. Achieving 30-by-30 may exacerbate inequitable access to nature because it will require more PAs inland, instead of near diverse coastal cities.
 
 tags:
 - Protected Areas
@@ -38,7 +38,7 @@ url_pdf: https://www.nature.com/articles/s41893-024-01274-1
 url_code: https://doi.org/10.6084/m9.figshare.23716650
 url_dataset: https://doi.org/10.6084/m9.figshare.23716650
 url_poster: ''
-url_project: https://annabatayo.com/project/protect_area/
+# url_project: https://annabatayo.com/project/protect_area/
 url_slides: ''
 url_source: ''
 url_video: ''

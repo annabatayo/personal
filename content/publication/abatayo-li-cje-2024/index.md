@@ -36,7 +36,7 @@ url_pdf: https://onlinelibrary.wiley.com/doi/10.1111/caje.12713
 url_code: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/Z1ZZHT
 url_dataset: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/Z1ZZHT
 url_poster: ''
-url_project: 'https://annabatayo.com/project/het_coop/'
+#url_project: 'https://annabatayo.com/project/het_coop/'
 url_slides: ''
 url_source: ''
 url_video: ''
