@@ -30,9 +30,9 @@ featured: false
 # links:
 # - name: ""
 #   url: ""
-# url_pdf: https://doi.org/10.1111/faf.70100
-# url_code: https://osf.io/w5byx/
-# url_dataset: https://osf.io/w5byx/
+url_pdf: https://doi.org/10.1111/faf.70100
+url_code: https://osf.io/w5byx/
+url_dataset: https://osf.io/w5byx/
 url_poster: ''
 url_project: ''
 url_slides: ''
