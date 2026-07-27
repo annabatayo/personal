@@ -82,6 +82,6 @@ I am an Assistant Professor with the <a href="https://www.wur.nl/en/Research-Res
 
 {{< icon name="download" pack="fas" >}} Download my {{< staticref "media/CV_Anna.Abatayo.pdf" "newtab" >}}CV{{< /staticref >}}. 
 
-{{< icon name="eye" pack="fas" >}} View my <a href="https://www.wur.nl/en/persons/anna-lou-al-anna-lou-abatayo.htm">profile at ENR Group</a>. 
+{{< icon name="eye" pack="fas" >}} View my <a href="https://www.wur.nl/en/persons/dr-al-anna-abatayo">profile at ENR Group</a>. 
 
 {{< icon name="eye" pack="fas" >}} View my <a href="https://research.wur.nl/en/persons/anna-abatayo">Research @ WUR</a>.
