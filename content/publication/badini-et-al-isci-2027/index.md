@@ -3,12 +3,20 @@ title: "What constitutes a success in Nature-based Solutions? Insights from the 
 authors:
 - Sofia Badini
 - Anna Lou Abatayo
-- V. Bennink
-- R. Bradaczek
-- M. Daumal
-- A. Mutlu
-- L. de Jong
-- and others
+- Viola Bennink
+- Floris Boogaard
+- Roxanne Bradaczek
+- Maya Daumal
+- Roy Erkens
+- Tatiana Filatova
+- Annemarie Groot
+- Lotte de Jong
+- Sverre van Klaveren
+- Sandra Kristiaan
+- Asli Multu
+- Edwin Peeters
+- Marjolein Sterk
+- Andries Richter
 date: "2027-01-01T00:00:00Z"
 doi: ""
 
@@ -25,7 +33,7 @@ publication_types: ["2"]
 publication: "*iScience*, forthcoming"
 publication_short: ""
 
-abstract: ""
+abstract: "Climate change is heightening flood risks worldwide, increasing interest in Nature-based Solutions (NbSs) such as river widening and floodplain lowering. Yet what constitutes a \"successful\" NbS remains unclear, with diverse interpretations and a lack of standardized evaluation criteria. This article examines how success is defined in academic and policy discourse and, using the largest river restoration project in the Netherlands as a case study, derives four practical lessons for NbS practitioners. First, NbS goals should be designed to evolve with changing contexts while preserving alignment between ecological, social, and economic objectives. Second, multiple actors observing the system can mitigate evaluation pitfalls when a coordinated monitoring framework is absent. Third, cross-sector coalitions can advance procedural justice, but when participation remains consultative and compensation covers only short-term nuisances, distributive concerns may go unaddressed. Fourth, strong narratives of success are crucial for scaling NbSs, but warrant scrutiny as they can obscure trade-offs and silence dissenting voices. Building on these lessons, we propose a conceptual framework that distinguishes between success in process and success in outcomes - two dimensions that can succeed or fail independently - as a basis for more rigorous and inclusive NbS evaluation."
 
 tags:
 - Nature-based Solutions
