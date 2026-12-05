@@ -29,7 +29,7 @@ tags:
 - Inequity
 - Income Inequity
 - Racial Inequity
-featured: false
+featured: true
 
 # links:
 # - name: ""
@@ -63,6 +63,10 @@ url_video: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Journal cover: show only as a thumbnail in lists, not as a banner on this page.
+image:
+  preview_only: true
 ---
 
 Supplementary materials can be found [here](https://static-content.springer.com/esm/art%3A10.1038%2Fs41893-024-01274-1/MediaObjects/41893_2024_1274_MOESM1_ESM.pdf).

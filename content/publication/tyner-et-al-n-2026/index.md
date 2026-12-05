@@ -29,7 +29,7 @@ tags:
 - Open Science
 - Replication
 - Social Science
-featured: false
+featured: true
 
 # links:
 # - name: ""
@@ -63,4 +63,8 @@ url_video: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Journal cover: show only as a thumbnail in lists, not as a banner on this page.
+image:
+  preview_only: true
 ---

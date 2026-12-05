@@ -29,7 +29,7 @@ tags:
 - Climate Engineering
 - Public Goods or Bads
 - Counter Geoengineering
-featured: false
+featured: true
 
 # links:
 # - name: ""
@@ -63,6 +63,10 @@ url_video: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Journal cover: show only as a thumbnail in lists, not as a banner on this page.
+image:
+  preview_only: true
 ---
 
 Supplementary materials can be found [here](https://www.pnas.org/content/117/24/13393/tab-figures-data). The data comes in four parts and can be downloaded [here](https://www.pnas.org/highwire/filestream/929033/field_highwire_adjunct_files/1/pnas.1916637117.sd01.txt), [here](https://www.pnas.org/highwire/filestream/929033/field_highwire_adjunct_files/1/pnas.1916637117.sd02.txt), [here](https://www.pnas.org/highwire/filestream/929033/field_highwire_adjunct_files/1/pnas.1916637117.sd03.txt), and [here](https://www.pnas.org/highwire/filestream/929033/field_highwire_adjunct_files/1/pnas.1916637117.sd04.txt). 

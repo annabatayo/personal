@@ -27,7 +27,7 @@ tags:
 - Endogenous Regulations
 - Exogenous Regulations
 - Common Pool Resources
-featured: false
+featured: true
 
 # links:
 # - name: ""
@@ -61,6 +61,10 @@ url_video: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Journal cover: show only as a thumbnail in lists, not as a banner on this page.
+image:
+  preview_only: true
 ---
 
 Supplementary materials can be found [here](https://www.tandfonline.com/doi/suppl/10.1080/13504851.2017.1363857/suppl_file/rael_a_1363857_sm4848.pdf).
