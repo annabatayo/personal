@@ -9,19 +9,19 @@
   weight = 10
 
 [[main]]
-  name = "RESEARCH"
-  url = "#publications"
-  weight = 20
+  name = "PUBLICATIONS"
+  url = "publication/"
+  weight = 30
 
 [[main]]
   name = "TEACHING"
   url = "teaching/"
-  weight = 30
+  weight = 40
 
 [[main]]
   name = "PROJECTS"
   url = "#projects"
-  weight = 40
+  weight = 20
 
 #[[main]]
 #  name = "RESOURCES"
