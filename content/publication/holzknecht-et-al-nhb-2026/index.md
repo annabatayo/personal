@@ -7,8 +7,13 @@ authors:
 - Jürgen Huber
 - Michael Kirchler
 - Anna Lou Abatayo
+- Magdalena Adamus
+- Lior Bakalo
+- Jesus Barreiro-Hurle
+- Burcak Bas
+- Piero Basaglia
 - and others
-date: "2027-01-01T00:00:00Z"
+date: "2026-11-27T00:00:00Z"
 doi: "10.1038/s41562-026-02629-8"
 
 # Schedule page publish date (NOT publication's date).
@@ -21,7 +26,7 @@ publishDate: "2026-11-27T00:00:00Z"
 publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
-publication: "*Nature Human Behaviour*, forthcoming"
+publication: "*Nature Human Behaviour*"
 publication_short: ""
 
 abstract: ""
