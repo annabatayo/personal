@@ -1,5 +1,5 @@
 ---
-title: "MARLIN: Winners and Losers of Marine Conservation in the Coral Triangle"
+title: "Winners and Losers of Marine Conservation"
 summary: This ERC-funded project examines who wins and who loses from marine conservation in the Coral Triangle.
 tags:
 - Conservation
