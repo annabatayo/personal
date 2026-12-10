@@ -1,6 +1,6 @@
 ---
-title: "Winners and Losers of Marine Conservation"
-summary: This ERC-funded project examines who wins and who loses from marine conservation in the Coral Triangle.
+title: Winners and Losers of Conservation
+summary: This ERC-funded project (MARLIN) examines who gains and who loses from marine conservation in the Coral Triangle.
 tags:
 - Conservation
 - Protected Areas
@@ -16,4 +16,4 @@ image:
   focal_point: Smart
 ---
 
-Marine conservation creates both winners and losers. Focusing on the Coral Triangle, MARLIN examines how the benefits and costs of marine conservation are distributed. This project is funded by a European Research Council (ERC) Consolidator Grant.
+*Winners and Losers of Marine Conservation in the Coral Triangle* (MARLIN). Marine conservation creates both winners and losers. Focusing on the Coral Triangle, this project examines how the benefits and costs of marine conservation are distributed. This project is funded by a European Research Council (ERC) Consolidator Grant.
