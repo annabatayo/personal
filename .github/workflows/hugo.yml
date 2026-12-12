@@ -1,0 +1,54 @@
+# Builds the Hugo site and publishes it to GitHub Pages on every push to master.
+name: Deploy Hugo site to GitHub Pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      HUGO_ENV: production
+      HUGO_ENABLEGITINFO: "true"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.21"
+
+      - name: Install Hugo (same version Netlify used)
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.80.0"
+          extended: true
+
+      - name: Build
+        run: hugo --gc --minify -b "https://annabatayo.com/"
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
